@@ -1,40 +1,40 @@
 {
- "genere_le": "2026-12-06T14:42+00:00",
+ "genere_le": "2026-12-07T17:33+00:00",
  "fx": {
-  "date": "2026-12-04",
-  "eur_chf": 0.9223
+  "date": "2026-12-07",
+  "eur_chf": 0.9259
  },
  "zones": {
   "annemasse": {
    "nom": "Annemasse",
    "n": 11,
    "moyenne": {
-    "sp95": 1.922,
-    "diesel": 2.015
+    "sp95": 1.938,
+    "diesel": 2.012
    },
    "min": {
-    "sp95": 1.864,
+    "sp95": 1.885,
     "diesel": 1.966
    },
    "moins_chers": {
     "sp95": [
      {
-      "adresse": "81 ROUTE DE THONON",
-      "ville": "Annemasse",
-      "prix": 1.864,
-      "maj": "2026-12-06T00:01:00+00:00"
-     },
-     {
-      "adresse": "66 ROUTE D'ETREMBIERES",
-      "ville": "Annemasse",
-      "prix": 1.864,
-      "maj": "2026-12-06T00:01:00+00:00"
-     },
-     {
       "adresse": "14 rue de la Résistance",
       "ville": "Annemasse",
-      "prix": 1.875,
-      "maj": "2026-12-04T10:16:45+00:00"
+      "prix": 1.885,
+      "maj": "2026-12-07T10:16:34+00:00"
+     },
+     {
+      "adresse": "17 rue des Teppes",
+      "ville": "Vétraz-Monthoux",
+      "prix": 1.885,
+      "maj": "2026-12-07T08:57:07+00:00"
+     },
+     {
+      "adresse": "6 Route des Vallées",
+      "ville": "Annemasse",
+      "prix": 1.894,
+      "maj": "2026-12-07T16:40:00+00:00"
      }
     ],
     "diesel": [
@@ -42,29 +42,29 @@
       "adresse": "81 ROUTE DE THONON",
       "ville": "Annemasse",
       "prix": 1.966,
-      "maj": "2026-12-06T00:01:00+00:00"
+      "maj": "2026-12-07T00:01:00+00:00"
      },
      {
-      "adresse": "66 ROUTE D'ETREMBIERES",
-      "ville": "Annemasse",
-      "prix": 1.966,
-      "maj": "2026-12-06T00:01:00+00:00"
+      "adresse": "17 rue des Teppes",
+      "ville": "Vétraz-Monthoux",
+      "prix": 1.969,
+      "maj": "2026-12-07T08:57:07+00:00"
      },
      {
       "adresse": "Rue Albert Hénon",
       "ville": "Ville-la-Grand",
       "prix": 1.975,
-      "maj": "2026-12-06T01:17:00+00:00"
+      "maj": "2026-12-07T09:29:00+00:00"
      }
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.773,
-    "diesel": 1.858
+    "sp95": 1.794,
+    "diesel": 1.863
    },
    "min_chf": {
-    "sp95": 1.719,
-    "diesel": 1.813
+    "sp95": 1.745,
+    "diesel": 1.82
    }
   },
   "stjulien": {
@@ -97,38 +97,38 @@
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.765,
-    "diesel": 1.876
+    "sp95": 1.772,
+    "diesel": 1.883
    },
    "min_chf": {
-    "sp95": 1.765,
-    "diesel": 1.876
+    "sp95": 1.772,
+    "diesel": 1.883
    }
   },
   "genisferney": {
    "nom": "Saint-Genis / Ferney",
    "n": 7,
    "moyenne": {
-    "sp95": 1.939,
-    "diesel": 2.057
+    "sp95": 1.941,
+    "diesel": 2.056
    },
    "min": {
-    "sp95": 1.875,
-    "diesel": 1.985
+    "sp95": 1.879,
+    "diesel": 1.979
    },
    "moins_chers": {
     "sp95": [
      {
       "adresse": "148 Rue des Chalets",
       "ville": "Saint-Genis-Pouilly",
-      "prix": 1.875,
-      "maj": "2026-12-04T09:18:08+00:00"
+      "prix": 1.879,
+      "maj": "2026-12-07T08:49:06+00:00"
      },
      {
       "adresse": "Route de Meyrin",
       "ville": "Ferney-Voltaire",
-      "prix": 1.889,
-      "maj": "2026-12-03T08:51:53+00:00"
+      "prix": 1.898,
+      "maj": "2026-12-07T10:39:17+00:00"
      },
      {
       "adresse": "route de Bellegarde",
@@ -141,8 +141,8 @@
      {
       "adresse": "148 Rue des Chalets",
       "ville": "Saint-Genis-Pouilly",
-      "prix": 1.985,
-      "maj": "2026-12-04T09:18:08+00:00"
+      "prix": 1.979,
+      "maj": "2026-12-07T08:49:06+00:00"
      },
      {
       "adresse": "RN5",
@@ -154,17 +154,17 @@
       "adresse": "Route de Meyrin",
       "ville": "Ferney-Voltaire",
       "prix": 1.999,
-      "maj": "2026-12-03T08:51:53+00:00"
+      "maj": "2026-12-07T10:39:17+00:00"
      }
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.788,
-    "diesel": 1.897
+    "sp95": 1.797,
+    "diesel": 1.904
    },
    "min_chf": {
-    "sp95": 1.729,
-    "diesel": 1.831
+    "sp95": 1.74,
+    "diesel": 1.832
    }
   },
   "divonnegex": {
@@ -172,11 +172,11 @@
    "n": 5,
    "moyenne": {
     "sp95": 1.963,
-    "diesel": 2.056
+    "diesel": 2.055
    },
    "min": {
     "sp95": 1.865,
-    "diesel": 1.999
+    "diesel": 1.995
    },
    "moins_chers": {
     "sp95": [
@@ -184,7 +184,7 @@
       "adresse": "Route de Divonne les Bains",
       "ville": "Gex",
       "prix": 1.865,
-      "maj": "2026-12-04T10:15:43+00:00"
+      "maj": "2026-12-07T08:49:04+00:00"
      },
      {
       "adresse": "156 Av. des Tilleuls",
@@ -203,8 +203,8 @@
      {
       "adresse": "Route de Divonne les Bains",
       "ville": "Gex",
-      "prix": 1.999,
-      "maj": "2026-12-04T10:15:43+00:00"
+      "prix": 1.995,
+      "maj": "2026-12-07T08:49:04+00:00"
      },
      {
       "adresse": "RN5",
@@ -221,44 +221,44 @@
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.81,
-    "diesel": 1.896
+    "sp95": 1.818,
+    "diesel": 1.903
    },
    "min_chf": {
-    "sp95": 1.72,
-    "diesel": 1.844
+    "sp95": 1.727,
+    "diesel": 1.847
    }
   },
   "thonon": {
    "nom": "Thonon-les-Bains",
    "n": 11,
    "moyenne": {
-    "sp95": 1.924,
-    "diesel": 2.049
+    "sp95": 1.921,
+    "diesel": 2.054
    },
    "min": {
-    "sp95": 1.865,
+    "sp95": 1.86,
     "diesel": 1.983
    },
    "moins_chers": {
     "sp95": [
      {
+      "adresse": "27 Avenue de Genève",
+      "ville": "Thonon-les-Bains",
+      "prix": 1.86,
+      "maj": "2026-12-07T06:39:07+00:00"
+     },
+     {
       "adresse": "7 RUE AMEDEE DE FORAS",
       "ville": "Thonon-les-Bains",
-      "prix": 1.865,
-      "maj": "2026-12-04T11:10:03+00:00"
+      "prix": 1.875,
+      "maj": "2026-12-07T08:50:42+00:00"
      },
      {
       "adresse": "54 Avenue d'Évian",
       "ville": "Thonon-les-Bains",
-      "prix": 1.884,
-      "maj": "2026-12-05T07:31:00+00:00"
-     },
-     {
-      "adresse": "61 AVENUE DE GENEVE",
-      "ville": "Thonon-les-Bains",
-      "prix": 1.899,
-      "maj": "2026-12-05T21:00:00+00:00"
+      "prix": 1.894,
+      "maj": "2026-12-07T10:25:00+00:00"
      }
     ],
     "diesel": [
@@ -266,7 +266,7 @@
       "adresse": "27 Avenue de Genève",
       "ville": "Thonon-les-Bains",
       "prix": 1.983,
-      "maj": "2026-12-06T07:58:47+00:00"
+      "maj": "2026-12-07T06:39:07+00:00"
      },
      {
       "adresse": "RTE DE GENEVE",
@@ -278,28 +278,28 @@
       "adresse": "7 RUE AMEDEE DE FORAS",
       "ville": "Thonon-les-Bains",
       "prix": 1.995,
-      "maj": "2026-12-04T11:10:03+00:00"
+      "maj": "2026-12-07T08:50:42+00:00"
      }
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.775,
-    "diesel": 1.89
+    "sp95": 1.779,
+    "diesel": 1.902
    },
    "min_chf": {
-    "sp95": 1.72,
-    "diesel": 1.829
+    "sp95": 1.722,
+    "diesel": 1.836
    }
   },
   "evian": {
    "nom": "Évian-les-Bains",
    "n": 7,
    "moyenne": {
-    "sp95": 1.916,
-    "diesel": 2.047
+    "sp95": 1.921,
+    "diesel": 2.052
    },
    "min": {
-    "sp95": 1.865,
+    "sp95": 1.875,
     "diesel": 1.995
    },
    "moins_chers": {
@@ -307,20 +307,20 @@
      {
       "adresse": "7 RUE AMEDEE DE FORAS",
       "ville": "Thonon-les-Bains",
-      "prix": 1.865,
-      "maj": "2026-12-04T11:10:03+00:00"
+      "prix": 1.875,
+      "maj": "2026-12-07T08:50:42+00:00"
      },
      {
       "adresse": "54 Avenue d'Évian",
       "ville": "Thonon-les-Bains",
-      "prix": 1.884,
-      "maj": "2026-12-05T07:31:00+00:00"
+      "prix": 1.894,
+      "maj": "2026-12-07T10:25:00+00:00"
      },
      {
       "adresse": "310 ALLEE DES BACOUNIS",
       "ville": "Lugrin",
       "prix": 1.899,
-      "maj": "2026-12-03T09:30:47+00:00"
+      "maj": "2026-12-07T09:41:41+00:00"
      }
     ],
     "diesel": [
@@ -328,29 +328,29 @@
       "adresse": "7 RUE AMEDEE DE FORAS",
       "ville": "Thonon-les-Bains",
       "prix": 1.995,
-      "maj": "2026-12-04T11:10:03+00:00"
+      "maj": "2026-12-07T08:50:42+00:00"
+     },
+     {
+      "adresse": "310 ALLEE DES BACOUNIS",
+      "ville": "Lugrin",
+      "prix": 1.999,
+      "maj": "2026-12-07T09:41:41+00:00"
      },
      {
       "adresse": "267 ROUTE DE VERS LES GRANGES",
       "ville": "Vinzier",
       "prix": 1.999,
       "maj": "2026-11-28T07:37:30+00:00"
-     },
-     {
-      "adresse": "RUE DE CARTHERAY",
-      "ville": "Publier",
-      "prix": 2.013,
-      "maj": "2026-12-05T11:27:12+00:00"
      }
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.767,
-    "diesel": 1.888
+    "sp95": 1.779,
+    "diesel": 1.9
    },
    "min_chf": {
-    "sp95": 1.72,
-    "diesel": 1.84
+    "sp95": 1.736,
+    "diesel": 1.847
    }
   },
   "lesrousses": {
@@ -407,58 +407,58 @@
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.867,
-    "diesel": 1.898
+    "sp95": 1.874,
+    "diesel": 1.906
    },
    "min_chf": {
-    "sp95": 1.742,
-    "diesel": 1.834
+    "sp95": 1.749,
+    "diesel": 1.842
    }
   },
   "jougne": {
    "nom": "Jougne",
    "n": 1,
    "moyenne": {
-    "sp95": 1.944,
-    "diesel": 1.992
+    "sp95": 1.939,
+    "diesel": 1.951
    },
    "min": {
-    "sp95": 1.944,
-    "diesel": 1.992
+    "sp95": 1.939,
+    "diesel": 1.951
    },
    "moins_chers": {
     "sp95": [
      {
       "adresse": "52, route de Lausanne",
       "ville": "Les Hôpitaux-Neufs",
-      "prix": 1.944,
-      "maj": "2026-12-05T07:46:21+00:00"
+      "prix": 1.939,
+      "maj": "2026-12-07T07:33:46+00:00"
      }
     ],
     "diesel": [
      {
       "adresse": "52, route de Lausanne",
       "ville": "Les Hôpitaux-Neufs",
-      "prix": 1.992,
-      "maj": "2026-12-05T07:46:21+00:00"
+      "prix": 1.951,
+      "maj": "2026-12-07T07:33:46+00:00"
      }
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.793,
-    "diesel": 1.837
+    "sp95": 1.795,
+    "diesel": 1.806
    },
    "min_chf": {
-    "sp95": 1.793,
-    "diesel": 1.837
+    "sp95": 1.795,
+    "diesel": 1.806
    }
   },
   "pontarlier": {
    "nom": "Pontarlier",
    "n": 7,
    "moyenne": {
-    "sp95": 1.996,
-    "diesel": 2.047
+    "sp95": 1.999,
+    "diesel": 2.046
    },
    "min": {
     "sp95": 1.959,
@@ -481,8 +481,8 @@
      {
       "adresse": "1 RUE DES MERAILLIS",
       "ville": "Les Fourgs",
-      "prix": 1.969,
-      "maj": "2026-11-24T15:18:49+00:00"
+      "prix": 1.979,
+      "maj": "2026-12-07T07:27:45+00:00"
      }
     ],
     "diesel": [
@@ -507,12 +507,12 @@
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.841,
-    "diesel": 1.888
+    "sp95": 1.851,
+    "diesel": 1.894
    },
    "min_chf": {
-    "sp95": 1.807,
-    "diesel": 1.861
+    "sp95": 1.814,
+    "diesel": 1.868
    }
   },
   "morteau": {
@@ -569,38 +569,38 @@
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.843,
-    "diesel": 1.905
+    "sp95": 1.85,
+    "diesel": 1.913
    },
    "min_chf": {
-    "sp95": 1.793,
-    "diesel": 1.89
+    "sp95": 1.8,
+    "diesel": 1.897
    }
   },
   "delle": {
    "nom": "Delle",
    "n": 5,
    "moyenne": {
-    "sp95": 2.019,
-    "diesel": 2.06
+    "sp95": 2.018,
+    "diesel": 2.056
    },
    "min": {
-    "sp95": 1.897,
-    "diesel": 1.978
+    "sp95": 1.896,
+    "diesel": 1.958
    },
    "moins_chers": {
     "sp95": [
+     {
+      "adresse": "COMBE DU MAGNY",
+      "ville": "Dampierre-les-Bois",
+      "prix": 1.896,
+      "maj": "2026-12-07T16:52:21+00:00"
+     },
      {
       "adresse": "37 FAUBOURG DE BELFORT",
       "ville": "Delle",
       "prix": 1.897,
       "maj": "2026-12-06T08:30:00+00:00"
-     },
-     {
-      "adresse": "COMBE DU MAGNY",
-      "ville": "Dampierre-les-Bois",
-      "prix": 1.899,
-      "maj": "2026-12-04T14:01:39+00:00"
      },
      {
       "adresse": "Rue Alfred Péchin",
@@ -613,8 +613,8 @@
      {
       "adresse": "COMBE DU MAGNY",
       "ville": "Dampierre-les-Bois",
-      "prix": 1.978,
-      "maj": "2026-12-04T14:01:39+00:00"
+      "prix": 1.958,
+      "maj": "2026-12-07T16:52:21+00:00"
      },
      {
       "adresse": "37 FAUBOURG DE BELFORT",
@@ -631,74 +631,74 @@
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.862,
-    "diesel": 1.9
+    "sp95": 1.868,
+    "diesel": 1.904
    },
    "min_chf": {
-    "sp95": 1.75,
-    "diesel": 1.824
+    "sp95": 1.756,
+    "diesel": 1.813
    }
   },
   "stlouis": {
    "nom": "Saint-Louis",
    "n": 8,
    "moyenne": {
-    "sp95": 2.03,
-    "diesel": 2.133
+    "sp95": 2.013,
+    "diesel": 2.126
    },
    "min": {
-    "sp95": 1.957,
-    "diesel": 2.052
+    "sp95": 1.953,
+    "diesel": 2.079
    },
    "moins_chers": {
     "sp95": [
      {
+      "adresse": "125 RUE DE MULHOUSE",
+      "ville": "Saint-Louis",
+      "prix": 1.953,
+      "maj": "2026-12-07T13:10:24+00:00"
+     },
+     {
       "adresse": "2 RUE DU RHIN",
       "ville": "Huningue",
+      "prix": 1.956,
+      "maj": "2026-12-07T12:30:16+00:00"
+     },
+     {
+      "adresse": "17 Route de St Louis",
+      "ville": "Huningue",
       "prix": 1.957,
-      "maj": "2026-12-05T08:04:32+00:00"
-     },
-     {
-      "adresse": "Carrefour de l'Europe",
-      "ville": "Bartenheim",
-      "prix": 1.969,
-      "maj": "2026-12-04T08:59:33+00:00"
-     },
-     {
-      "adresse": "Rue du 19 Novembre",
-      "ville": "Blotzheim",
-      "prix": 1.969,
-      "maj": "2026-12-06T01:17:00+00:00"
+      "maj": "2026-12-07T11:33:14+00:00"
      }
     ],
     "diesel": [
      {
-      "adresse": "1 Rue de Seville",
+      "adresse": "Carrefour de l'Europe",
+      "ville": "Bartenheim",
+      "prix": 2.079,
+      "maj": "2026-12-07T16:47:59+00:00"
+     },
+     {
+      "adresse": "125 RUE DE MULHOUSE",
       "ville": "Saint-Louis",
-      "prix": 2.052,
-      "maj": "2026-12-06T01:17:00+00:00"
+      "prix": 2.079,
+      "maj": "2026-12-07T13:10:24+00:00"
      },
      {
       "adresse": "2 RUE DU RHIN",
       "ville": "Huningue",
-      "prix": 2.087,
-      "maj": "2026-12-05T08:04:32+00:00"
-     },
-     {
-      "adresse": "Carrefour de l'Europe",
-      "ville": "Bartenheim",
-      "prix": 2.089,
-      "maj": "2026-12-04T08:59:33+00:00"
+      "prix": 2.086,
+      "maj": "2026-12-07T12:30:16+00:00"
      }
     ]
    },
    "moyenne_chf": {
-    "sp95": 1.872,
-    "diesel": 1.967
+    "sp95": 1.864,
+    "diesel": 1.968
    },
    "min_chf": {
-    "sp95": 1.805,
-    "diesel": 1.893
+    "sp95": 1.808,
+    "diesel": 1.925
    }
   }
  },
@@ -775,8 +775,8 @@
    "ville": "Pouilley-les-Vignes",
    "sp95": 1.89,
    "sp95_maj": "2026-11-27T09:27:42+00:00",
-   "diesel": 2.039,
-   "diesel_maj": "2026-12-04T07:09:33+00:00"
+   "diesel": 2.019,
+   "diesel_maj": "2026-12-07T09:19:55+00:00"
   },
   {
    "id": "74250003",
@@ -862,9 +862,9 @@
    "adresse": "14 Rue de Berne",
    "ville": "Illzach",
    "sp95": 2.062,
-   "sp95_maj": "2026-12-05T10:31:35+00:00",
-   "diesel": 2.049,
-   "diesel_maj": "2026-12-05T10:31:35+00:00"
+   "sp95_maj": "2026-12-07T11:11:05+00:00",
+   "diesel": 2.051,
+   "diesel_maj": "2026-12-07T11:11:05+00:00"
   },
   {
    "id": "68270001",
@@ -873,9 +873,9 @@
    "adresse": "130 Route de Soultz",
    "ville": "Wittenheim",
    "sp95": 1.909,
-   "sp95_maj": "2026-12-04T11:01:34+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T11:01:33+00:00"
+   "sp95_maj": "2026-12-07T10:56:12+00:00",
+   "diesel": 2.025,
+   "diesel_maj": "2026-12-07T10:56:11+00:00"
   },
   {
    "id": "68200004",
@@ -884,9 +884,9 @@
    "adresse": "258 RUE DE BELFORT",
    "ville": "Mulhouse",
    "sp95": 1.925,
-   "sp95_maj": "2026-12-04T11:01:15+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T11:01:15+00:00"
+   "sp95_maj": "2026-12-07T10:41:03+00:00",
+   "diesel": 2.053,
+   "diesel_maj": "2026-12-07T10:41:03+00:00"
   },
   {
    "id": "25110001",
@@ -906,9 +906,9 @@
    "adresse": "AVENUE DE LA PLAINE",
    "ville": "Annecy",
    "sp95": 1.896,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.049,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95_maj": "2026-12-07T10:06:00+00:00",
+   "diesel": 2.065,
+   "diesel_maj": "2026-12-07T10:06:00+00:00"
   },
   {
    "id": "74960003",
@@ -917,9 +917,9 @@
    "adresse": "1 Avenue de la République",
    "ville": "Annecy",
    "sp95": 1.909,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.102,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95_maj": "2026-12-07T10:06:00+00:00",
+   "diesel": 2.117,
+   "diesel_maj": "2026-12-07T10:06:00+00:00"
   },
   {
    "id": "70000001",
@@ -929,8 +929,8 @@
    "ville": "Vesoul",
    "sp95": 1.891,
    "sp95_maj": "2026-12-01T10:04:01+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T10:24:09+00:00"
+   "diesel": 1.998,
+   "diesel_maj": "2026-12-07T10:19:40+00:00"
   },
   {
    "id": "25500007",
@@ -949,10 +949,10 @@
    "lon": 6.12456,
    "adresse": "134 avenue de geneve",
    "ville": "Annecy",
-   "sp95": 2.003,
-   "sp95_maj": "2026-12-05T13:06:00+00:00",
-   "diesel": 2.052,
-   "diesel_maj": "2026-12-05T13:06:00+00:00"
+   "sp95": 2.004,
+   "sp95_maj": "2026-12-07T13:07:00+00:00",
+   "diesel": 2.044,
+   "diesel_maj": "2026-12-07T13:07:00+00:00"
   },
   {
    "id": "74700001",
@@ -960,10 +960,10 @@
    "lon": 6.62936,
    "adresse": "1751 Avenue de Genève",
    "ville": "Sallanches",
-   "sp95": 1.995,
-   "sp95_maj": "2026-12-04T00:43:00+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T00:43:00+00:00"
+   "sp95": 1.996,
+   "sp95_maj": "2026-12-07T00:44:00+00:00",
+   "diesel": 2.011,
+   "diesel_maj": "2026-12-07T00:44:00+00:00"
   },
   {
    "id": "68200025",
@@ -972,20 +972,9 @@
    "adresse": "151, AVENUE DE COLMAR",
    "ville": "Mulhouse",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-06T06:00:00+00:00",
+   "sp95_maj": "2026-12-07T06:00:00+00:00",
    "diesel": 2.129,
-   "diesel_maj": "2026-12-06T06:00:00+00:00"
-  },
-  {
-   "id": "68701001",
-   "lat": 47.795,
-   "lon": 7.172,
-   "adresse": "Faubourg de Belfort",
-   "ville": "Cernay",
-   "sp95": 1.99,
-   "sp95_maj": "2026-12-04T07:02:56+00:00",
-   "diesel": 2.099,
-   "diesel_maj": "2026-12-05T08:24:35+00:00"
+   "diesel_maj": "2026-12-07T06:00:00+00:00"
   },
   {
    "id": "74800001",
@@ -997,6 +986,17 @@
    "sp95_maj": "2026-11-17T18:55:03+00:00",
    "diesel": 2.16,
    "diesel_maj": "2026-12-04T08:04:58+00:00"
+  },
+  {
+   "id": "68701001",
+   "lat": 47.795,
+   "lon": 7.172,
+   "adresse": "Faubourg de Belfort",
+   "ville": "Cernay",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "74570004",
@@ -1015,10 +1015,10 @@
    "lon": 7.337,
    "adresse": "Rue de Kingersheim",
    "ville": "Wittenheim",
-   "sp95": 1.929,
-   "sp95_maj": "2026-12-05T19:12:28+00:00",
-   "diesel": 2.049,
-   "diesel_maj": "2026-12-05T19:12:28+00:00"
+   "sp95": 1.912,
+   "sp95_maj": "2026-12-07T09:47:26+00:00",
+   "diesel": 2.016,
+   "diesel_maj": "2026-12-07T09:47:26+00:00"
   },
   {
    "id": "73310002",
@@ -1092,21 +1092,10 @@
    "lon": 6.999,
    "adresse": "8, rue du general de gaulle",
    "ville": "Masevaux-Niederbruck",
-   "sp95": 1.949,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.035,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
-  },
-  {
-   "id": "1100008",
-   "lat": 46.267,
-   "lon": 5.655,
-   "adresse": "32 COURS DE VERDUN",
-   "ville": "Oyonnax",
-   "sp95": 1.88,
-   "sp95_maj": "2026-12-04T15:49:46+00:00",
-   "diesel": 2.01,
-   "diesel_maj": "2026-12-04T15:49:46+00:00"
+   "sp95": 1.946,
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.044,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "70200004",
@@ -1120,15 +1109,26 @@
    "diesel_maj": "2026-12-04T11:55:36+00:00"
   },
   {
+   "id": "1100008",
+   "lat": 46.267,
+   "lon": 5.655,
+   "adresse": "32 COURS DE VERDUN",
+   "ville": "Oyonnax",
+   "sp95": 1.891,
+   "sp95_maj": "2026-12-07T09:21:08+00:00",
+   "diesel": 2.003,
+   "diesel_maj": "2026-12-07T09:21:08+00:00"
+  },
+  {
    "id": "74440004",
    "lat": 46.09132,
    "lon": 6.67337,
    "adresse": "520 ROUTE DES HOTTES",
    "ville": "Verchaix",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-03T08:10:29+00:00",
-   "diesel": 2.23,
-   "diesel_maj": "2026-12-03T08:10:29+00:00"
+   "sp95_maj": "2026-12-07T08:55:47+00:00",
+   "diesel": 2.12,
+   "diesel_maj": "2026-12-07T08:55:47+00:00"
   },
   {
    "id": "68170004",
@@ -1137,9 +1137,9 @@
    "adresse": "64 RUE DE MULHOUSE",
    "ville": "Rixheim",
    "sp95": 2.063,
-   "sp95_maj": "2026-12-06T01:18:00+00:00",
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
    "diesel": 2.052,
-   "diesel_maj": "2026-12-06T01:18:00+00:00"
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "74000007",
@@ -1171,8 +1171,8 @@
    "ville": "Pusey",
    "sp95": 1.99,
    "sp95_maj": "2026-12-01T09:04:24+00:00",
-   "diesel": 1.99,
-   "diesel_maj": "2026-11-26T08:00:00+00:00"
+   "diesel": 1.97,
+   "diesel_maj": "2026-12-07T14:10:29+00:00"
   },
   {
    "id": "90500001",
@@ -1204,8 +1204,8 @@
    "ville": "Belfort",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 1.989,
-   "diesel_maj": "2026-12-06T08:24:17+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "74300004",
@@ -1213,10 +1213,10 @@
    "lon": 6.52416,
    "adresse": "RD 19 Lieu dit Les Bossons",
    "ville": "Thyez",
-   "sp95": 1.929,
-   "sp95_maj": "2026-12-02T08:25:13+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T08:26:00+00:00"
+   "sp95": 1.939,
+   "sp95_maj": "2026-12-07T08:23:32+00:00",
+   "diesel": 2.019,
+   "diesel_maj": "2026-12-07T08:23:31+00:00"
   },
   {
    "id": "25300013",
@@ -1252,17 +1252,6 @@
    "diesel_maj": "2026-11-27T08:40:19+00:00"
   },
   {
-   "id": "68460001",
-   "lat": 47.768,
-   "lon": 7.252,
-   "adresse": "RN 66",
-   "ville": "Lutterbach",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": null,
-   "diesel_maj": null
-  },
-  {
    "id": "74130006",
    "lat": 46.084,
    "lon": 6.404,
@@ -1274,15 +1263,26 @@
    "diesel_maj": "2026-12-04T08:20:14+00:00"
   },
   {
+   "id": "68460001",
+   "lat": 47.768,
+   "lon": 7.252,
+   "adresse": "RN 66",
+   "ville": "Lutterbach",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
+  },
+  {
    "id": "74300009",
    "lat": 46.015,
    "lon": 6.625,
    "adresse": "180 allée des Noyères",
    "ville": "Magland",
-   "sp95": 1.919,
-   "sp95_maj": "2026-12-04T09:33:23+00:00",
-   "diesel": 2.019,
-   "diesel_maj": "2026-12-04T09:33:24+00:00"
+   "sp95": 1.929,
+   "sp95_maj": "2026-12-07T09:26:53+00:00",
+   "diesel": 2.029,
+   "diesel_maj": "2026-12-07T09:26:53+00:00"
   },
   {
    "id": "74370003",
@@ -1303,8 +1303,8 @@
    "ville": "Lugrin",
    "sp95": 1.899,
    "sp95_maj": "2026-11-30T10:04:06+00:00",
-   "diesel": 2.019,
-   "diesel_maj": "2026-12-03T09:30:47+00:00"
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-07T09:41:41+00:00"
   },
   {
    "id": "70300004",
@@ -1334,10 +1334,10 @@
    "lon": 5.94475,
    "adresse": "2 RUE RENE CHAR",
    "ville": "Besançon",
-   "sp95": 1.892,
-   "sp95_maj": "2026-12-03T06:39:54+00:00",
-   "diesel": 2.019,
-   "diesel_maj": "2026-12-03T06:39:54+00:00"
+   "sp95": 1.907,
+   "sp95_maj": "2026-12-07T06:36:05+00:00",
+   "diesel": 2.01,
+   "diesel_maj": "2026-12-07T06:36:04+00:00"
   },
   {
    "id": "25430003",
@@ -1384,17 +1384,6 @@
    "diesel_maj": "2026-12-02T00:01:00+00:00"
   },
   {
-   "id": "74100011",
-   "lat": 46.195,
-   "lon": 6.261,
-   "adresse": "81 ROUTE DE THONON",
-   "ville": "Annemasse",
-   "sp95": 1.864,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
-   "diesel": 1.966,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
-  },
-  {
    "id": "74310002",
    "lat": 45.89603,
    "lon": 6.80957,
@@ -1404,6 +1393,17 @@
    "sp95_maj": "2026-12-02T07:18:30+00:00",
    "diesel": 2.069,
    "diesel_maj": "2026-12-03T07:34:37+00:00"
+  },
+  {
+   "id": "74100011",
+   "lat": 46.195,
+   "lon": 6.261,
+   "adresse": "81 ROUTE DE THONON",
+   "ville": "Annemasse",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": 1.966,
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "70100007",
@@ -1423,9 +1423,9 @@
    "adresse": "AUTOROUTE A36 - AIRE DE BESANCON MARCHAUX",
    "ville": "Marchaux-Chaudefontaine",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": 2.115,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "74200019",
@@ -1489,9 +1489,9 @@
    "adresse": "1 avenue du général de Gaulle",
    "ville": "Belfort",
    "sp95": 1.948,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.044,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.015,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "74100007",
@@ -1500,9 +1500,9 @@
    "adresse": "Rue Albert Hénon",
    "ville": "Ville-la-Grand",
    "sp95": 1.955,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
    "diesel": 1.975,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "74320006",
@@ -1533,9 +1533,9 @@
    "adresse": "18 BD.DE LA ROCADE",
    "ville": "Annecy",
    "sp95": 1.864,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": 1.98,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "25800003",
@@ -1543,10 +1543,10 @@
    "lon": 6.33096,
    "adresse": "5 ROUTE VERNIER FONTAINE",
    "ville": "Valdahon",
-   "sp95": 1.871,
-   "sp95_maj": "2026-12-04T13:40:53+00:00",
-   "diesel": 1.97,
-   "diesel_maj": "2026-12-04T13:40:52+00:00"
+   "sp95": 1.869,
+   "sp95_maj": "2026-12-07T14:51:17+00:00",
+   "diesel": 1.929,
+   "diesel_maj": "2026-12-07T14:51:17+00:00"
   },
   {
    "id": "74200006",
@@ -1554,10 +1554,10 @@
    "lon": 6.491,
    "adresse": "54 Avenue d'Évian",
    "ville": "Thonon-les-Bains",
-   "sp95": 1.884,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.076,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95": 1.894,
+   "sp95_maj": "2026-12-07T10:25:00+00:00",
+   "diesel": 2.091,
+   "diesel_maj": "2026-12-07T10:25:00+00:00"
   },
   {
    "id": "90500002",
@@ -1588,9 +1588,9 @@
    "adresse": "A40 - KM79 - SENS MILAN MACON",
    "ville": "Valleiry",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": 2.11,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "25000011",
@@ -1609,10 +1609,10 @@
    "lon": 6.916,
    "adresse": "COMBE DU MAGNY",
    "ville": "Dampierre-les-Bois",
-   "sp95": 1.899,
-   "sp95_maj": "2026-12-04T14:01:39+00:00",
-   "diesel": 1.978,
-   "diesel_maj": "2026-12-04T14:01:39+00:00"
+   "sp95": 1.896,
+   "sp95_maj": "2026-12-07T16:52:21+00:00",
+   "diesel": 1.958,
+   "diesel_maj": "2026-12-07T16:52:21+00:00"
   },
   {
    "id": "39460001",
@@ -1631,10 +1631,10 @@
    "lon": 6.729,
    "adresse": "Autoroute A36",
    "ville": "Écot",
-   "sp95": 2.056,
-   "sp95_maj": "2026-12-04T08:39:35+00:00",
-   "diesel": 2.156,
-   "diesel_maj": "2026-12-04T08:39:35+00:00"
+   "sp95": 2.057,
+   "sp95_maj": "2026-12-07T08:54:10+00:00",
+   "diesel": 2.119,
+   "diesel_maj": "2026-12-07T08:54:10+00:00"
   },
   {
    "id": "39000007",
@@ -1645,7 +1645,7 @@
    "sp95": null,
    "sp95_maj": null,
    "diesel": 2.007,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "25480004",
@@ -1765,8 +1765,8 @@
    "ville": "Saône",
    "sp95": 1.949,
    "sp95_maj": "2026-12-04T14:19:44+00:00",
-   "diesel": 1.975,
-   "diesel_maj": "2026-12-04T14:19:43+00:00"
+   "diesel": 1.959,
+   "diesel_maj": "2026-12-07T11:01:09+00:00"
   },
   {
    "id": "68500003",
@@ -1824,6 +1824,17 @@
    "diesel_maj": "2026-11-30T10:22:19+00:00"
   },
   {
+   "id": "39300004",
+   "lat": 46.74,
+   "lon": 5.916,
+   "adresse": "1 Avenue Jean Jaurès",
+   "ville": "Champagnole",
+   "sp95": 1.895,
+   "sp95_maj": "2026-12-05T12:16:26+00:00",
+   "diesel": 1.979,
+   "diesel_maj": "2026-12-07T10:27:27+00:00"
+  },
+  {
    "id": "39402001",
    "lat": 46.52443,
    "lon": 6.02145,
@@ -1833,17 +1844,6 @@
    "sp95_maj": "2026-12-03T07:53:37+00:00",
    "diesel": 2.1,
    "diesel_maj": "2026-12-03T07:58:31+00:00"
-  },
-  {
-   "id": "39300004",
-   "lat": 46.74,
-   "lon": 5.916,
-   "adresse": "1 Avenue Jean Jaurès",
-   "ville": "Champagnole",
-   "sp95": 1.895,
-   "sp95_maj": "2026-12-05T12:16:26+00:00",
-   "diesel": 1.995,
-   "diesel_maj": "2026-12-05T12:16:26+00:00"
   },
   {
    "id": "74350003",
@@ -1906,10 +1906,32 @@
    "lon": 6.14428,
    "adresse": "Carrefour de la Vaugine",
    "ville": "Vesoul",
-   "sp95": 1.899,
-   "sp95_maj": "2026-11-25T12:47:47+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-11-28T09:19:51+00:00"
+   "sp95": 1.889,
+   "sp95_maj": "2026-12-07T12:45:37+00:00",
+   "diesel": 1.979,
+   "diesel_maj": "2026-12-07T12:45:37+00:00"
+  },
+  {
+   "id": "74310003",
+   "lat": 45.89846,
+   "lon": 6.81174,
+   "adresse": "ROUTE NATIONALE 205 - AUTOROUTE BLANCHE",
+   "ville": "Les Houches",
+   "sp95": 1.924,
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
+   "diesel": 2.05,
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
+  },
+  {
+   "id": "74600013",
+   "lat": 45.877,
+   "lon": 6.073,
+   "adresse": "A41 AIRE DE LA RIPAILLE",
+   "ville": "Annecy",
+   "sp95": 1.99,
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
+   "diesel": 2.25,
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "74320001",
@@ -1919,30 +1941,8 @@
    "ville": "Sevrier",
    "sp95": 1.999,
    "sp95_maj": "2026-11-30T09:32:19+00:00",
-   "diesel": 2.1,
-   "diesel_maj": "2026-12-04T12:18:43+00:00"
-  },
-  {
-   "id": "74600013",
-   "lat": 45.877,
-   "lon": 6.073,
-   "adresse": "A41 AIRE DE LA RIPAILLE",
-   "ville": "Annecy",
-   "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
-   "diesel": 2.25,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
-  },
-  {
-   "id": "74310003",
-   "lat": 45.89846,
-   "lon": 6.81174,
-   "adresse": "ROUTE NATIONALE 205 - AUTOROUTE BLANCHE",
-   "ville": "Les Houches",
-   "sp95": 1.924,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
-   "diesel": 2.05,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel": 2.075,
+   "diesel_maj": "2026-12-07T09:33:31+00:00"
   },
   {
    "id": "74200020",
@@ -1951,9 +1951,9 @@
    "adresse": "61 AVENUE DE GENEVE",
    "ville": "Thonon-les-Bains",
    "sp95": 1.899,
-   "sp95_maj": "2026-12-05T21:00:00+00:00",
+   "sp95_maj": "2026-12-06T21:00:00+00:00",
    "diesel": 2.079,
-   "diesel_maj": "2026-12-05T21:00:00+00:00"
+   "diesel_maj": "2026-12-06T21:00:00+00:00"
   },
   {
    "id": "74440002",
@@ -1984,9 +1984,20 @@
    "adresse": "AUTOROUTE A35 - AIRE DE BATTENHEIM",
    "ville": "Battenheim",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": 2.095,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
+  },
+  {
+   "id": "1300003",
+   "lat": 45.778,
+   "lon": 5.689,
+   "adresse": "RN 504 - ZI de Penaye",
+   "ville": "Chazey-Bons",
+   "sp95": 1.85,
+   "sp95_maj": "2026-12-04T08:27:04+00:00",
+   "diesel": 1.939,
+   "diesel_maj": "2026-12-07T12:42:51+00:00"
   },
   {
    "id": "39220002",
@@ -1998,17 +2009,6 @@
    "sp95_maj": "2026-12-02T00:01:00+00:00",
    "diesel": 2.099,
    "diesel_maj": "2026-12-02T00:01:00+00:00"
-  },
-  {
-   "id": "1300003",
-   "lat": 45.778,
-   "lon": 5.689,
-   "adresse": "RN 504 - ZI de Penaye",
-   "ville": "Chazey-Bons",
-   "sp95": 1.85,
-   "sp95_maj": "2026-12-04T08:27:04+00:00",
-   "diesel": 1.965,
-   "diesel_maj": "2026-12-04T08:27:04+00:00"
   },
   {
    "id": "25240001",
@@ -2041,7 +2041,7 @@
    "sp95": null,
    "sp95_maj": null,
    "diesel": 2.139,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "88160003",
@@ -2060,10 +2060,10 @@
    "lon": 7.493,
    "adresse": "Carrefour de l'Europe",
    "ville": "Bartenheim",
-   "sp95": 1.969,
-   "sp95_maj": "2026-12-04T08:59:33+00:00",
-   "diesel": 2.089,
-   "diesel_maj": "2026-12-03T09:13:13+00:00"
+   "sp95": 1.959,
+   "sp95_maj": "2026-12-07T16:47:59+00:00",
+   "diesel": 2.079,
+   "diesel_maj": "2026-12-07T16:47:59+00:00"
   },
   {
    "id": "68520006",
@@ -2072,9 +2072,9 @@
    "adresse": "AUTOROUTE A36 - AIRE PORTE D'ALSACE",
    "ville": "Burnhaupt-le-Bas",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": 2.25,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "1100004",
@@ -2216,8 +2216,8 @@
    "ville": "Annecy",
    "sp95": 1.99,
    "sp95_maj": "2026-11-20T07:15:18+00:00",
-   "diesel": 2.13,
-   "diesel_maj": "2026-12-01T08:50:04+00:00"
+   "diesel": 2.082,
+   "diesel_maj": "2026-12-07T08:41:41+00:00"
   },
   {
    "id": "68210001",
@@ -2231,17 +2231,6 @@
    "diesel_maj": "2026-12-04T08:45:50+00:00"
   },
   {
-   "id": "74800005",
-   "lat": 46.0696,
-   "lon": 6.3185,
-   "adresse": "80 ROUTE DE LA ROCHE",
-   "ville": "Amancy",
-   "sp95": 2.09,
-   "sp95_maj": "2026-11-30T13:00:24+00:00",
-   "diesel": 2.099,
-   "diesel_maj": "2026-11-30T13:00:24+00:00"
-  },
-  {
    "id": "25200003",
    "lat": 47.509,
    "lon": 6.779,
@@ -2251,6 +2240,17 @@
    "sp95_maj": "2026-12-04T07:56:16+00:00",
    "diesel": 2.029,
    "diesel_maj": "2026-12-05T07:51:28+00:00"
+  },
+  {
+   "id": "74800005",
+   "lat": 46.0696,
+   "lon": 6.3185,
+   "adresse": "80 ROUTE DE LA ROCHE",
+   "ville": "Amancy",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": 2.099,
+   "diesel_maj": "2026-11-30T13:00:24+00:00"
   },
   {
    "id": "39130004",
@@ -2293,8 +2293,8 @@
    "ville": "Illtal",
    "sp95": 1.999,
    "sp95_maj": "2026-11-30T11:26:39+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-05T09:27:33+00:00"
+   "diesel": 2.029,
+   "diesel_maj": "2026-12-07T07:30:24+00:00"
   },
   {
    "id": "39200005",
@@ -2330,6 +2330,17 @@
    "diesel_maj": "2026-12-02T08:20:15+00:00"
   },
   {
+   "id": "70800002",
+   "lat": 47.882,
+   "lon": 6.295,
+   "adresse": "ROUTE DE LUXEUIL",
+   "ville": "Corbenay",
+   "sp95": 1.884,
+   "sp95_maj": "2026-12-07T07:48:15+00:00",
+   "diesel": 1.99,
+   "diesel_maj": "2026-12-07T07:48:15+00:00"
+  },
+  {
    "id": "25000026",
    "lat": 47.244,
    "lon": 5.984,
@@ -2337,30 +2348,8 @@
    "ville": "Besançon",
    "sp95": 1.905,
    "sp95_maj": "2026-12-04T12:15:17+00:00",
-   "diesel": 2.029,
-   "diesel_maj": "2026-12-04T12:15:17+00:00"
-  },
-  {
-   "id": "70800002",
-   "lat": 47.882,
-   "lon": 6.295,
-   "adresse": "ROUTE DE LUXEUIL",
-   "ville": "Corbenay",
-   "sp95": 1.879,
-   "sp95_maj": "2026-12-04T07:57:19+00:00",
-   "diesel": 1.989,
-   "diesel_maj": "2026-12-04T07:57:18+00:00"
-  },
-  {
-   "id": "74100014",
-   "lat": 46.19444,
-   "lon": 6.25515,
-   "adresse": "14 rue de la Résistance",
-   "ville": "Annemasse",
-   "sp95": 1.875,
-   "sp95_maj": "2026-12-04T10:16:45+00:00",
-   "diesel": 1.975,
-   "diesel_maj": "2026-12-03T10:16:08+00:00"
+   "diesel": 1.995,
+   "diesel_maj": "2026-12-07T10:14:36+00:00"
   },
   {
    "id": "25660002",
@@ -2372,6 +2361,17 @@
    "sp95_maj": "2026-11-21T13:07:17+00:00",
    "diesel": 1.999,
    "diesel_maj": "2026-12-04T18:57:23+00:00"
+  },
+  {
+   "id": "74100014",
+   "lat": 46.19444,
+   "lon": 6.25515,
+   "adresse": "14 rue de la Résistance",
+   "ville": "Annemasse",
+   "sp95": 1.885,
+   "sp95_maj": "2026-12-07T10:16:34+00:00",
+   "diesel": 1.979,
+   "diesel_maj": "2026-12-07T10:16:34+00:00"
   },
   {
    "id": "74430001",
@@ -2402,7 +2402,7 @@
    "adresse": "17 AVENUE CHAMBERY",
    "ville": "Annecy",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-05T20:00:00+00:00",
+   "sp95_maj": "2026-12-06T20:00:00+00:00",
    "diesel": null,
    "diesel_maj": null
   },
@@ -2413,9 +2413,9 @@
    "adresse": "ROUTE DES VIGNES",
    "ville": "La Balme-de-Sillingy",
    "sp95": 1.948,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.027,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.03,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "25500005",
@@ -2489,10 +2489,10 @@
    "lon": 6.83794,
    "adresse": "4 RUE PHILIPPE GOUDEY",
    "ville": "Exincourt",
-   "sp95": 1.999,
-   "sp95_maj": "2026-12-01T09:47:28+00:00",
-   "diesel": 2.039,
-   "diesel_maj": "2026-12-04T10:03:16+00:00"
+   "sp95": 1.977,
+   "sp95_maj": "2026-12-07T09:43:03+00:00",
+   "diesel": 2.049,
+   "diesel_maj": "2026-12-07T09:43:03+00:00"
   },
   {
    "id": "74130016",
@@ -2522,10 +2522,10 @@
    "lon": 6.14,
    "adresse": "RN 57",
    "ville": "Mamirolle",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": null,
-   "diesel_maj": null
+   "sp95": 1.864,
+   "sp95_maj": "2026-12-07T09:05:05+00:00",
+   "diesel": 1.97,
+   "diesel_maj": "2026-12-07T09:05:05+00:00"
   },
   {
    "id": "74290002",
@@ -2566,21 +2566,21 @@
    "lon": 6.819,
    "adresse": "94 Chemin des Vorges",
    "ville": "La Chapelle-d'Abondance",
-   "sp95": 2.019,
-   "sp95_maj": "2026-11-25T09:38:50+00:00",
-   "diesel": 2.039,
-   "diesel_maj": "2026-11-25T09:38:50+00:00"
+   "sp95": 1.985,
+   "sp95_maj": "2026-12-07T08:31:04+00:00",
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-07T08:31:03+00:00"
   },
   {
-   "id": "68690001",
-   "lat": 47.856,
-   "lon": 7.055,
-   "adresse": "1 Rue du Général de Gaulle",
-   "ville": "Moosch",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": 2.179,
-   "diesel_maj": "2026-12-03T08:32:56+00:00"
+   "id": "1170003",
+   "lat": 46.33755,
+   "lon": 6.07534,
+   "adresse": "Route de Divonne les Bains",
+   "ville": "Gex",
+   "sp95": 1.865,
+   "sp95_maj": "2026-12-04T10:15:43+00:00",
+   "diesel": 1.995,
+   "diesel_maj": "2026-12-07T08:49:04+00:00"
   },
   {
    "id": "74300001",
@@ -2594,15 +2594,15 @@
    "diesel_maj": "2026-12-02T08:21:46+00:00"
   },
   {
-   "id": "1170003",
-   "lat": 46.33755,
-   "lon": 6.07534,
-   "adresse": "Route de Divonne les Bains",
-   "ville": "Gex",
-   "sp95": 1.865,
-   "sp95_maj": "2026-12-04T10:15:43+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-11-24T08:37:22+00:00"
+   "id": "68690001",
+   "lat": 47.856,
+   "lon": 7.055,
+   "adresse": "1 Rue du Général de Gaulle",
+   "ville": "Moosch",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "68800002",
@@ -2632,10 +2632,10 @@
    "lon": 5.968,
    "adresse": "2 ROUTE DE GRAY",
    "ville": "Pirey",
-   "sp95": 1.872,
-   "sp95_maj": "2026-12-04T22:06:13+00:00",
-   "diesel": 1.986,
-   "diesel_maj": "2026-12-04T22:06:12+00:00"
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "1170002",
@@ -2665,10 +2665,10 @@
    "lon": 6.15894,
    "adresse": "RN 19 ROUTE DE PARIS BP 30217",
    "ville": "Vesoul",
-   "sp95": 1.88,
-   "sp95_maj": "2026-12-03T08:07:14+00:00",
-   "diesel": 1.98,
-   "diesel_maj": "2026-12-03T08:07:14+00:00"
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "25610001",
@@ -2689,8 +2689,8 @@
    "ville": "Audincourt",
    "sp95": 1.945,
    "sp95_maj": "2026-12-05T11:53:49+00:00",
-   "diesel": 1.979,
-   "diesel_maj": "2026-12-05T11:53:49+00:00"
+   "diesel": 1.974,
+   "diesel_maj": "2026-12-07T12:22:04+00:00"
   },
   {
    "id": "25000023",
@@ -2700,8 +2700,8 @@
    "ville": "Besançon",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 1.986,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "70150001",
@@ -2731,10 +2731,10 @@
    "lon": 6.276,
    "adresse": "17 rue des Teppes",
    "ville": "Vétraz-Monthoux",
-   "sp95": 1.875,
-   "sp95_maj": "2026-12-04T08:15:18+00:00",
-   "diesel": 1.975,
-   "diesel_maj": "2026-12-04T08:15:18+00:00"
+   "sp95": 1.885,
+   "sp95_maj": "2026-12-07T08:57:07+00:00",
+   "diesel": 1.969,
+   "diesel_maj": "2026-12-07T08:57:07+00:00"
   },
   {
    "id": "25000007",
@@ -2775,10 +2775,10 @@
    "lon": 6.456,
    "adresse": "27 Avenue de Genève",
    "ville": "Thonon-les-Bains",
-   "sp95": null,
-   "sp95_maj": null,
+   "sp95": 1.86,
+   "sp95_maj": "2026-12-07T06:39:07+00:00",
    "diesel": 1.983,
-   "diesel_maj": "2026-12-06T07:58:47+00:00"
+   "diesel_maj": "2026-12-07T06:39:07+00:00"
   },
   {
    "id": "68680003",
@@ -2809,9 +2809,9 @@
    "adresse": "39 Rue Clemenceau",
    "ville": "Champagnole",
    "sp95": 1.989,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.029,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 1.995,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "25800002",
@@ -2865,8 +2865,8 @@
    "ville": "Orchamps-Vennes",
    "sp95": 1.968,
    "sp95_maj": "2026-12-04T10:42:34+00:00",
-   "diesel": 2.047,
-   "diesel_maj": "2026-12-04T10:42:34+00:00"
+   "diesel": 2.044,
+   "diesel_maj": "2026-12-07T08:35:41+00:00"
   },
   {
    "id": "25370002",
@@ -2874,10 +2874,10 @@
    "lon": 6.37855,
    "adresse": "52, route de Lausanne",
    "ville": "Les Hôpitaux-Neufs",
-   "sp95": 1.944,
-   "sp95_maj": "2026-12-05T07:46:21+00:00",
-   "diesel": 1.992,
-   "diesel_maj": "2026-12-05T07:46:21+00:00"
+   "sp95": 1.939,
+   "sp95_maj": "2026-12-07T07:33:46+00:00",
+   "diesel": 1.951,
+   "diesel_maj": "2026-12-07T07:33:46+00:00"
   },
   {
    "id": "25150005",
@@ -2929,10 +2929,10 @@
    "lon": 5.929,
    "adresse": "ZA DU PRE MUNNY",
    "ville": "Péron",
-   "sp95": 1.855,
-   "sp95_maj": "2026-12-05T08:23:10+00:00",
-   "diesel": 1.975,
-   "diesel_maj": "2026-12-05T08:23:09+00:00"
+   "sp95": 1.859,
+   "sp95_maj": "2026-12-07T10:20:45+00:00",
+   "diesel": 1.969,
+   "diesel_maj": "2026-12-07T10:20:45+00:00"
   },
   {
    "id": "74230007",
@@ -2940,10 +2940,10 @@
    "lon": 6.32907,
    "adresse": "34 RUE DE LA SAULNE",
    "ville": "Thônes",
-   "sp95": 1.955,
-   "sp95_maj": "2026-12-03T07:40:32+00:00",
-   "diesel": 2.139,
-   "diesel_maj": "2026-12-01T13:08:52+00:00"
+   "sp95": 1.958,
+   "sp95_maj": "2026-12-07T10:48:26+00:00",
+   "diesel": 2.119,
+   "diesel_maj": "2026-12-07T10:48:26+00:00"
   },
   {
    "id": "68490002",
@@ -2975,8 +2975,8 @@
    "ville": "Altkirch",
    "sp95": 1.999,
    "sp95_maj": "2026-11-28T08:33:15+00:00",
-   "diesel": 2.169,
-   "diesel_maj": "2026-12-02T08:32:29+00:00"
+   "diesel": 2.099,
+   "diesel_maj": "2026-12-07T10:25:00+00:00"
   },
   {
    "id": "74520011",
@@ -2984,10 +2984,10 @@
    "lon": 5.97894,
    "adresse": "ACQUIT EST",
    "ville": "Valleiry",
-   "sp95": 1.889,
-   "sp95_maj": "2026-12-03T07:05:35+00:00",
-   "diesel": 2.023,
-   "diesel_maj": "2026-12-03T07:05:35+00:00"
+   "sp95": 1.894,
+   "sp95_maj": "2026-12-07T09:10:13+00:00",
+   "diesel": 2.024,
+   "diesel_maj": "2026-12-07T09:10:13+00:00"
   },
   {
    "id": "39220006",
@@ -3006,10 +3006,10 @@
    "lon": 5.687,
    "adresse": "RN83",
    "ville": "Poligny",
-   "sp95": 1.929,
-   "sp95_maj": "2026-12-02T10:07:04+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-01T09:26:34+00:00"
+   "sp95": 1.899,
+   "sp95_maj": "2026-12-07T10:18:54+00:00",
+   "diesel": 1.985,
+   "diesel_maj": "2026-12-07T10:18:54+00:00"
   },
   {
    "id": "74200016",
@@ -3017,10 +3017,10 @@
    "lon": 6.49641,
    "adresse": "7 RUE AMEDEE DE FORAS",
    "ville": "Thonon-les-Bains",
-   "sp95": 1.865,
-   "sp95_maj": "2026-12-04T11:10:03+00:00",
+   "sp95": 1.875,
+   "sp95_maj": "2026-12-07T08:50:42+00:00",
    "diesel": 1.995,
-   "diesel_maj": "2026-12-04T11:10:03+00:00"
+   "diesel_maj": "2026-12-07T08:50:42+00:00"
   },
   {
    "id": "68620001",
@@ -3028,10 +3028,10 @@
    "lon": 7.083,
    "adresse": "53 Rue du Rhin",
    "ville": "Bitschwiller-lès-Thann",
-   "sp95": 2.02,
-   "sp95_maj": "2026-11-27T09:00:49+00:00",
-   "diesel": 2.189,
-   "diesel_maj": "2026-11-23T09:25:15+00:00"
+   "sp95": 1.999,
+   "sp95_maj": "2026-12-07T08:23:41+00:00",
+   "diesel": 2.099,
+   "diesel_maj": "2026-12-07T08:23:41+00:00"
   },
   {
    "id": "70400003",
@@ -3041,8 +3041,8 @@
    "ville": "Héricourt",
    "sp95": 1.948,
    "sp95_maj": "2026-12-03T23:59:00+00:00",
-   "diesel": 2.029,
-   "diesel_maj": "2026-12-03T23:59:00+00:00"
+   "diesel": 1.998,
+   "diesel_maj": "2026-12-07T10:32:34+00:00"
   },
   {
    "id": "68510001",
@@ -3050,10 +3050,10 @@
    "lon": 7.445,
    "adresse": "ZAC HOEL",
    "ville": "Sierentz",
-   "sp95": 1.942,
-   "sp95_maj": "2026-12-04T14:08:19+00:00",
-   "diesel": 2.072,
-   "diesel_maj": "2026-12-04T14:08:18+00:00"
+   "sp95": 1.953,
+   "sp95_maj": "2026-12-07T09:19:21+00:00",
+   "diesel": 2.062,
+   "diesel_maj": "2026-12-07T09:19:21+00:00"
   },
   {
    "id": "25420006",
@@ -3084,9 +3084,9 @@
    "adresse": "4 BIS CHEMIN DES ALLUEGES",
    "ville": "Annecy",
    "sp95": 1.949,
-   "sp95_maj": "2026-12-06T06:00:00+00:00",
+   "sp95_maj": "2026-12-07T06:00:00+00:00",
    "diesel": 2.069,
-   "diesel_maj": "2026-12-06T06:00:00+00:00"
+   "diesel_maj": "2026-12-07T06:00:00+00:00"
   },
   {
    "id": "70500004",
@@ -3155,6 +3155,17 @@
    "diesel_maj": "2026-12-02T08:54:57+00:00"
   },
   {
+   "id": "70300009",
+   "lat": 47.805,
+   "lon": 6.383,
+   "adresse": "28 Rue Édouard Herriot",
+   "ville": "Saint-Sauveur",
+   "sp95": 1.884,
+   "sp95_maj": "2026-12-07T09:58:10+00:00",
+   "diesel": 1.981,
+   "diesel_maj": "2026-12-07T09:58:10+00:00"
+  },
+  {
    "id": "74190003",
    "lat": 45.91878,
    "lon": 6.70405,
@@ -3164,17 +3175,6 @@
    "sp95_maj": "2026-11-24T08:46:00+00:00",
    "diesel": 2.015,
    "diesel_maj": "2026-11-25T11:25:54+00:00"
-  },
-  {
-   "id": "70300009",
-   "lat": 47.805,
-   "lon": 6.383,
-   "adresse": "28 Rue Édouard Herriot",
-   "ville": "Saint-Sauveur",
-   "sp95": 1.884,
-   "sp95_maj": "2026-12-05T08:38:38+00:00",
-   "diesel": null,
-   "diesel_maj": null
   },
   {
    "id": "52500003",
@@ -3260,9 +3260,9 @@
    "adresse": "Rue du 19 Novembre",
    "ville": "Blotzheim",
    "sp95": 1.969,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
+   "sp95_maj": "2026-12-07T09:30:00+00:00",
    "diesel": 2.089,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "diesel_maj": "2026-12-07T09:30:00+00:00"
   },
   {
    "id": "70000005",
@@ -3270,10 +3270,10 @@
    "lon": 6.15873,
    "adresse": "22 Route de Paris",
    "ville": "Vesoul",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": null,
-   "diesel_maj": null
+   "sp95": 1.885,
+   "sp95_maj": "2026-12-07T08:09:10+00:00",
+   "diesel": 1.981,
+   "diesel_maj": "2026-12-07T08:09:10+00:00"
   },
   {
    "id": "68260001",
@@ -3281,10 +3281,10 @@
    "lon": 7.342,
    "adresse": "45 Rue d'illzach",
    "ville": "Kingersheim",
-   "sp95": 1.908,
-   "sp95_maj": "2026-12-06T01:18:00+00:00",
-   "diesel": 2.024,
-   "diesel_maj": "2026-12-06T01:18:00+00:00"
+   "sp95": 1.911,
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.015,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "25330001",
@@ -3326,9 +3326,9 @@
    "adresse": "37 Rue Edouard Herriot,",
    "ville": "Luxeuil-les-Bains",
    "sp95": 1.949,
-   "sp95_maj": "2026-12-06T06:00:00+00:00",
+   "sp95_maj": "2026-12-07T06:00:00+00:00",
    "diesel": 2.099,
-   "diesel_maj": "2026-12-06T06:00:00+00:00"
+   "diesel_maj": "2026-12-07T06:00:00+00:00"
   },
   {
    "id": "70110002",
@@ -3382,8 +3382,8 @@
    "ville": "Scionzier",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 1.998,
-   "diesel_maj": "2026-12-02T09:15:48+00:00"
+   "diesel": 2.019,
+   "diesel_maj": "2026-12-07T12:23:03+00:00"
   },
   {
    "id": "74300003",
@@ -3392,9 +3392,9 @@
    "adresse": "1 Avenue du Mont-Blanc",
    "ville": "Cluses",
    "sp95": 1.91,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.096,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95_maj": "2026-12-07T10:06:00+00:00",
+   "diesel": 2.112,
+   "diesel_maj": "2026-12-07T10:06:00+00:00"
   },
   {
    "id": "74500009",
@@ -3403,9 +3403,9 @@
    "adresse": "9 AVENUE ANNA DE NOUAILLES",
    "ville": "Évian-les-Bains",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-06T06:00:00+00:00",
+   "sp95_maj": "2026-12-07T06:00:00+00:00",
    "diesel": 2.099,
-   "diesel_maj": "2026-12-06T06:00:00+00:00"
+   "diesel_maj": "2026-12-07T06:00:00+00:00"
   },
   {
    "id": "74120006",
@@ -3413,10 +3413,10 @@
    "lon": 6.626,
    "adresse": "ROUTE NATIONALE 522",
    "ville": "Megève",
-   "sp95": 1.951,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95": null,
+   "sp95_maj": null,
    "diesel": 1.987,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "25220002",
@@ -3457,10 +3457,10 @@
    "lon": 7.26,
    "adresse": "Route de Mulhouse",
    "ville": "Altkirch",
-   "sp95": 1.91,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.028,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "sp95": 1.912,
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.001,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "25430001",
@@ -3479,10 +3479,10 @@
    "lon": 7.357,
    "adresse": "Rue du Stade",
    "ville": "Riedisheim",
-   "sp95": 1.959,
-   "sp95_maj": "2026-12-05T19:59:00+00:00",
-   "diesel": 2.069,
-   "diesel_maj": "2026-12-04T19:59:00+00:00"
+   "sp95": 1.939,
+   "sp95_maj": "2026-12-07T08:11:54+00:00",
+   "diesel": 2.045,
+   "diesel_maj": "2026-12-07T08:11:54+00:00"
   },
   {
    "id": "68120002",
@@ -3502,9 +3502,9 @@
    "adresse": "Aire de Porte d' Alsace - A36",
    "ville": "Burnhaupt-le-Bas",
    "sp95": 2.049,
-   "sp95_maj": "2026-12-06T08:00:00+00:00",
+   "sp95_maj": "2026-12-07T08:00:00+00:00",
    "diesel": 2.109,
-   "diesel_maj": "2026-12-06T08:00:00+00:00"
+   "diesel_maj": "2026-12-07T08:00:00+00:00"
   },
   {
    "id": "39110003",
@@ -3600,10 +3600,10 @@
    "lon": 6.337,
    "adresse": "rue du maréchal de Lattre de Tassigny",
    "ville": "Valdahon",
-   "sp95": 1.965,
-   "sp95_maj": "2026-11-23T10:11:11+00:00",
-   "diesel": 2.135,
-   "diesel_maj": "2026-11-23T10:11:11+00:00"
+   "sp95": 1.969,
+   "sp95_maj": "2026-12-07T10:43:34+00:00",
+   "diesel": 2.079,
+   "diesel_maj": "2026-12-07T10:43:33+00:00"
   },
   {
    "id": "90100003",
@@ -3645,9 +3645,9 @@
    "adresse": "1 ROUTE DE BELCHAMP",
    "ville": "Valentigney",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": 2.095,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "70000010",
@@ -3655,10 +3655,10 @@
    "lon": 6.136,
    "adresse": "Rue Olivier Albert",
    "ville": "Noidans-lès-Vesoul",
-   "sp95": 1.89,
-   "sp95_maj": "2026-11-30T10:30:42+00:00",
-   "diesel": 1.99,
-   "diesel_maj": "2026-11-30T13:05:31+00:00"
+   "sp95": 1.88,
+   "sp95_maj": "2026-12-07T14:10:52+00:00",
+   "diesel": 1.97,
+   "diesel_maj": "2026-12-07T14:10:52+00:00"
   },
   {
    "id": "70300008",
@@ -3776,8 +3776,8 @@
    "lon": 6.392,
    "adresse": "RN 57",
    "ville": "Luxeuil-les-Bains",
-   "sp95": 1.889,
-   "sp95_maj": "2026-11-30T11:44:48+00:00",
+   "sp95": 1.91,
+   "sp95_maj": "2026-12-07T13:20:58+00:00",
    "diesel": 2.019,
    "diesel_maj": "2026-12-03T10:58:51+00:00"
   },
@@ -3789,8 +3789,8 @@
    "ville": "Vétraz-Monthoux",
    "sp95": 1.99,
    "sp95_maj": "2026-12-04T08:04:49+00:00",
-   "diesel": 2.099,
-   "diesel_maj": "2026-12-04T08:04:48+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "39230002",
@@ -3837,17 +3837,6 @@
    "diesel_maj": "2026-12-01T08:02:14+00:00"
   },
   {
-   "id": "68130001",
-   "lat": 47.62338,
-   "lon": 7.27144,
-   "adresse": "14 RUE D'ALTKIRCH",
-   "ville": "Wittersdorf",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": null,
-   "diesel_maj": null
-  },
-  {
    "id": "39700018",
    "lat": 47.152,
    "lon": 5.76,
@@ -3857,6 +3846,17 @@
    "sp95_maj": "2026-12-02T05:25:35+00:00",
    "diesel": 1.999,
    "diesel_maj": "2026-12-05T05:26:11+00:00"
+  },
+  {
+   "id": "68130001",
+   "lat": 47.62338,
+   "lon": 7.27144,
+   "adresse": "14 RUE D'ALTKIRCH",
+   "ville": "Wittersdorf",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "68300002",
@@ -3875,8 +3875,8 @@
    "lon": 5.94842,
    "adresse": "Boulevard de l'Europe",
    "ville": "Rumilly",
-   "sp95": 1.887,
-   "sp95_maj": "2026-12-04T12:01:31+00:00",
+   "sp95": 1.888,
+   "sp95_maj": "2026-12-07T10:20:02+00:00",
    "diesel": 1.999,
    "diesel_maj": "2026-12-04T12:01:31+00:00"
   },
@@ -3974,10 +3974,10 @@
    "lon": 6.814,
    "adresse": "LE PIED DES GOUTTES",
    "ville": "Montbéliard",
-   "sp95": 1.948,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
+   "sp95": 1.952,
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
    "diesel": 2.029,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "68390002",
@@ -3987,8 +3987,8 @@
    "ville": "Sausheim",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 2.271,
-   "diesel_maj": "2026-12-05T09:30:00+00:00"
+   "diesel": 2.223,
+   "diesel_maj": "2026-12-07T13:00:00+00:00"
   },
   {
    "id": "25420005",
@@ -4084,10 +4084,10 @@
    "lon": 5.648,
    "adresse": "74 Rue Jules Michelet",
    "ville": "Oyonnax",
-   "sp95": 1.88,
-   "sp95_maj": "2026-12-03T08:22:07+00:00",
-   "diesel": 2.01,
-   "diesel_maj": "2026-12-03T08:22:06+00:00"
+   "sp95": 1.891,
+   "sp95_maj": "2026-12-07T08:18:43+00:00",
+   "diesel": 1.954,
+   "diesel_maj": "2026-12-07T08:18:42+00:00"
   },
   {
    "id": "25600004",
@@ -4108,8 +4108,8 @@
    "ville": "Devecey",
    "sp95": 1.959,
    "sp95_maj": "2026-12-04T10:00:12+00:00",
-   "diesel": 2.039,
-   "diesel_maj": "2026-12-04T10:00:12+00:00"
+   "diesel": 2.031,
+   "diesel_maj": "2026-12-07T09:22:53+00:00"
   },
   {
    "id": "25110002",
@@ -4153,7 +4153,7 @@
    "sp95": null,
    "sp95_maj": null,
    "diesel": 2.031,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "39130008",
@@ -4216,10 +4216,10 @@
    "lon": 6.409,
    "adresse": "Aire de Pontchy Bonneville - A40",
    "ville": "Bonneville",
-   "sp95": 2.326,
-   "sp95_maj": "2026-12-05T09:30:00+00:00",
-   "diesel": 2.342,
-   "diesel_maj": "2026-12-05T09:30:00+00:00"
+   "sp95": 2.286,
+   "sp95_maj": "2026-12-07T13:00:00+00:00",
+   "diesel": 2.272,
+   "diesel_maj": "2026-12-07T13:00:00+00:00"
   },
   {
    "id": "25300012",
@@ -4227,21 +4227,10 @@
    "lon": 6.395,
    "adresse": "1 RUE DES MERAILLIS",
    "ville": "Les Fourgs",
-   "sp95": 1.969,
-   "sp95_maj": "2026-11-24T15:18:49+00:00",
-   "diesel": 2.099,
-   "diesel_maj": "2026-11-24T15:18:49+00:00"
-  },
-  {
-   "id": "68100009",
-   "lat": 47.74,
-   "lon": 7.339,
-   "adresse": "24 RUE D'ALTKIRCH",
-   "ville": "Mulhouse",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": 2.121,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "sp95": 1.979,
+   "sp95_maj": "2026-12-07T07:27:45+00:00",
+   "diesel": 2.089,
+   "diesel_maj": "2026-12-07T07:27:45+00:00"
   },
   {
    "id": "25410004",
@@ -4253,6 +4242,17 @@
    "sp95_maj": "2026-11-26T16:53:10+00:00",
    "diesel": 1.999,
    "diesel_maj": "2026-12-02T14:01:50+00:00"
+  },
+  {
+   "id": "68100009",
+   "lat": 47.74,
+   "lon": 7.339,
+   "adresse": "24 RUE D'ALTKIRCH",
+   "ville": "Mulhouse",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": 2.121,
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "39170002",
@@ -4381,10 +4381,10 @@
    "lon": 5.59965,
    "adresse": "ZA GRAY SUD CARREFOUR DES HAUTS PRES",
    "ville": "Gray",
-   "sp95": 1.959,
-   "sp95_maj": "2026-12-01T12:33:31+00:00",
-   "diesel": 2.029,
-   "diesel_maj": "2026-12-03T08:58:54+00:00"
+   "sp95": 1.969,
+   "sp95_maj": "2026-12-07T10:56:55+00:00",
+   "diesel": 2.049,
+   "diesel_maj": "2026-12-07T10:56:54+00:00"
   },
   {
    "id": "68740001",
@@ -4403,10 +4403,10 @@
    "lon": 5.82327,
    "adresse": "69 Rue de la République",
    "ville": "Valserhône",
-   "sp95": 1.929,
-   "sp95_maj": "2026-12-02T11:04:07+00:00",
-   "diesel": 2.099,
-   "diesel_maj": "2026-12-02T11:04:07+00:00"
+   "sp95": 1.939,
+   "sp95_maj": "2026-12-07T10:58:57+00:00",
+   "diesel": 2.079,
+   "diesel_maj": "2026-12-07T10:58:57+00:00"
   },
   {
    "id": "25000020",
@@ -4447,10 +4447,10 @@
    "lon": 6.867,
    "adresse": "28 Avenue du Général Leclerc",
    "ville": "Seloncourt",
-   "sp95": 1.873,
-   "sp95_maj": "2026-12-04T09:03:15+00:00",
-   "diesel": 1.989,
-   "diesel_maj": "2026-12-04T09:03:15+00:00"
+   "sp95": 1.897,
+   "sp95_maj": "2026-12-07T09:26:35+00:00",
+   "diesel": 1.978,
+   "diesel_maj": "2026-12-07T09:26:35+00:00"
   },
   {
    "id": "68470003",
@@ -4469,10 +4469,10 @@
    "lon": 5.59812,
    "adresse": "Rue Masonod",
    "ville": "Plateau d'Hauteville",
-   "sp95": 1.894,
-   "sp95_maj": "2026-12-03T09:01:31+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-03T09:01:31+00:00"
+   "sp95": 1.914,
+   "sp95_maj": "2026-12-07T09:06:46+00:00",
+   "diesel": 2.017,
+   "diesel_maj": "2026-12-07T09:06:46+00:00"
   },
   {
    "id": "70120003",
@@ -4482,8 +4482,8 @@
    "ville": "Malvillers",
    "sp95": 1.94,
    "sp95_maj": "2026-11-26T08:29:21+00:00",
-   "diesel": 2.19,
-   "diesel_maj": "2026-11-26T08:29:21+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "1590002",
@@ -4503,9 +4503,9 @@
    "adresse": "7, rue de Bettendorf",
    "ville": "Hirsingue",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.028,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.001,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "74180001",
@@ -4513,8 +4513,8 @@
    "lon": 6.461,
    "adresse": "123 ROUTE DE MONTRENAZ",
    "ville": "Saint-Jeoire",
-   "sp95": 1.929,
-   "sp95_maj": "2026-12-04T12:00:00+00:00",
+   "sp95": 1.939,
+   "sp95_maj": "2026-12-07T12:00:00+00:00",
    "diesel": 1.999,
    "diesel_maj": "2026-11-25T14:00:00+00:00"
   },
@@ -4524,10 +4524,10 @@
    "lon": 5.604,
    "adresse": "RTE DE LA CLUSE RN 84",
    "ville": "Nantua",
-   "sp95": 1.904,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95": null,
+   "sp95_maj": null,
    "diesel": 1.999,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "68480003",
@@ -4537,8 +4537,8 @@
    "ville": "Ferrette",
    "sp95": 1.903,
    "sp95_maj": "2026-12-05T11:04:21+00:00",
-   "diesel": 1.98,
-   "diesel_maj": "2026-12-05T11:04:21+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "74920001",
@@ -4570,8 +4570,8 @@
    "ville": "Valserhône",
    "sp95": 1.989,
    "sp95_maj": "2026-12-02T09:40:01+00:00",
-   "diesel": 2.079,
-   "diesel_maj": "2026-12-04T09:28:11+00:00"
+   "diesel": 2.059,
+   "diesel_maj": "2026-12-07T09:06:36+00:00"
   },
   {
    "id": "25720002",
@@ -4601,10 +4601,10 @@
    "lon": 6.847,
    "adresse": "66 RUE DE SELONCOURT",
    "ville": "Audincourt",
-   "sp95": 1.999,
-   "sp95_maj": "2026-12-02T09:37:26+00:00",
-   "diesel": 2.043,
-   "diesel_maj": "2026-12-02T09:37:26+00:00"
+   "sp95": 1.989,
+   "sp95_maj": "2026-12-07T10:08:30+00:00",
+   "diesel": 2.049,
+   "diesel_maj": "2026-12-07T10:08:29+00:00"
   },
   {
    "id": "25300009",
@@ -4636,8 +4636,8 @@
    "ville": "Mulhouse",
    "sp95": 1.924,
    "sp95_maj": "2026-12-01T08:51:50+00:00",
-   "diesel": 2.044,
-   "diesel_maj": "2026-12-05T08:49:18+00:00"
+   "diesel": 2.052,
+   "diesel_maj": "2026-12-07T08:47:26+00:00"
   },
   {
    "id": "70200006",
@@ -4701,9 +4701,9 @@
    "adresse": "20 Avenue de Verdun",
    "ville": "Le Thillot",
    "sp95": 1.99,
-   "sp95_maj": "2026-11-16T18:51:09+00:00",
+   "sp95_maj": "2026-12-07T10:01:46+00:00",
    "diesel": 2.119,
-   "diesel_maj": "2026-12-05T08:30:28+00:00"
+   "diesel_maj": "2026-12-07T10:01:45+00:00"
   },
   {
    "id": "1410001",
@@ -4722,8 +4722,8 @@
    "lon": 6.073,
    "adresse": "ZI La Mandallaz",
    "ville": "Epagny Metz-Tessy",
-   "sp95": 1.904,
-   "sp95_maj": "2026-12-04T11:31:49+00:00",
+   "sp95": 1.909,
+   "sp95_maj": "2026-12-07T12:29:42+00:00",
    "diesel": 2.013,
    "diesel_maj": "2026-12-04T11:31:48+00:00"
   },
@@ -4790,30 +4790,8 @@
    "ville": "Viuz-en-Sallaz",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 1.989,
-   "diesel_maj": "2026-12-04T13:41:27+00:00"
-  },
-  {
-   "id": "70100003",
-   "lat": 47.445,
-   "lon": 5.598,
-   "adresse": "20 Avenue du Maréchal Lyautey",
-   "ville": "Gray",
-   "sp95": 1.954,
-   "sp95_maj": "2026-12-05T08:18:05+00:00",
-   "diesel": 2.019,
-   "diesel_maj": "2026-12-05T08:18:05+00:00"
-  },
-  {
-   "id": "39200003",
-   "lat": 46.379,
-   "lon": 5.839,
-   "adresse": "16 Route de Lyon",
-   "ville": "Saint-Claude",
-   "sp95": 1.845,
-   "sp95_maj": "2026-12-03T07:23:46+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-03T07:23:46+00:00"
+   "diesel": 1.99,
+   "diesel_maj": "2026-12-07T16:42:48+00:00"
   },
   {
    "id": "70200008",
@@ -4827,6 +4805,28 @@
    "diesel_maj": "2026-11-26T08:00:00+00:00"
   },
   {
+   "id": "39200003",
+   "lat": 46.379,
+   "lon": 5.839,
+   "adresse": "16 Route de Lyon",
+   "ville": "Saint-Claude",
+   "sp95": 1.845,
+   "sp95_maj": "2026-12-03T07:23:46+00:00",
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-03T07:23:46+00:00"
+  },
+  {
+   "id": "70100003",
+   "lat": 47.445,
+   "lon": 5.598,
+   "adresse": "20 Avenue du Maréchal Lyautey",
+   "ville": "Gray",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": 2.019,
+   "diesel_maj": "2026-12-05T08:18:05+00:00"
+  },
+  {
    "id": "74170001",
    "lat": 45.88,
    "lon": 6.717,
@@ -4834,8 +4834,8 @@
    "ville": "Saint-Gervais-les-Bains",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 2.098,
-   "diesel_maj": "2026-12-02T09:25:21+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "74600017",
@@ -4843,8 +4843,8 @@
    "lon": 6.089,
    "adresse": "AVENUE D AIX LES BAINS",
    "ville": "Annecy",
-   "sp95": 1.912,
-   "sp95_maj": "2026-12-04T11:16:39+00:00",
+   "sp95": 1.922,
+   "sp95_maj": "2026-12-07T10:59:11+00:00",
    "diesel": 2.013,
    "diesel_maj": "2026-12-04T11:16:38+00:00"
   },
@@ -4855,9 +4855,9 @@
    "adresse": "37 Rue de Kingersheim",
    "ville": "Wittenheim",
    "sp95": 1.918,
-   "sp95_maj": "2026-12-03T13:37:00+00:00",
-   "diesel": 2.073,
-   "diesel_maj": "2026-12-03T13:37:00+00:00"
+   "sp95_maj": "2026-12-07T10:06:00+00:00",
+   "diesel": 2.089,
+   "diesel_maj": "2026-12-07T10:06:00+00:00"
   },
   {
    "id": "25420002",
@@ -4898,10 +4898,10 @@
    "lon": 6.004,
    "adresse": "ROUTE D'AIX LES BAINS N° 1463",
    "ville": "Alby-sur-Chéran",
-   "sp95": null,
-   "sp95_maj": null,
+   "sp95": 1.882,
+   "sp95_maj": "2026-12-07T11:06:44+00:00",
    "diesel": 1.99,
-   "diesel_maj": "2026-12-05T12:47:16+00:00"
+   "diesel_maj": "2026-12-07T11:06:44+00:00"
   },
   {
    "id": "90200002",
@@ -4909,10 +4909,10 @@
    "lon": 6.836,
    "adresse": "3 ZAC du Mont Jean",
    "ville": "Giromagny",
-   "sp95": 1.949,
-   "sp95_maj": "2026-11-30T06:37:29+00:00",
-   "diesel": 2.015,
-   "diesel_maj": "2026-11-30T06:37:29+00:00"
+   "sp95": 1.946,
+   "sp95_maj": "2026-12-07T06:22:43+00:00",
+   "diesel": 2.022,
+   "diesel_maj": "2026-12-07T06:22:43+00:00"
   },
   {
    "id": "68703001",
@@ -4923,7 +4923,7 @@
    "sp95": 1.927,
    "sp95_maj": "2026-11-30T10:32:52+00:00",
    "diesel": 2.027,
-   "diesel_maj": "2026-12-04T10:14:37+00:00"
+   "diesel_maj": "2026-12-07T10:39:11+00:00"
   },
   {
    "id": "1350003",
@@ -4937,6 +4937,17 @@
    "diesel_maj": "2026-12-05T09:20:01+00:00"
   },
   {
+   "id": "68330002",
+   "lat": 47.598,
+   "lon": 7.59,
+   "adresse": "2 RUE DU RHIN",
+   "ville": "Huningue",
+   "sp95": 1.956,
+   "sp95_maj": "2026-12-07T12:30:16+00:00",
+   "diesel": 2.086,
+   "diesel_maj": "2026-12-07T12:30:16+00:00"
+  },
+  {
    "id": "74930001",
    "lat": 46.13143,
    "lon": 6.26999,
@@ -4946,17 +4957,6 @@
    "sp95_maj": "2026-12-06T08:22:57+00:00",
    "diesel": 2.025,
    "diesel_maj": "2026-12-06T08:22:57+00:00"
-  },
-  {
-   "id": "68330002",
-   "lat": 47.598,
-   "lon": 7.59,
-   "adresse": "2 RUE DU RHIN",
-   "ville": "Huningue",
-   "sp95": 1.957,
-   "sp95_maj": "2026-12-05T08:04:32+00:00",
-   "diesel": 2.087,
-   "diesel_maj": "2026-12-05T08:04:32+00:00"
   },
   {
    "id": "68200018",
@@ -4976,9 +4976,9 @@
    "adresse": "1 Rue de Seville",
    "ville": "Saint-Louis",
    "sp95": 2.155,
-   "sp95_maj": "2026-12-06T01:17:00+00:00",
-   "diesel": 2.052,
-   "diesel_maj": "2026-12-06T01:17:00+00:00"
+   "sp95_maj": "2026-12-07T09:29:00+00:00",
+   "diesel": 2.086,
+   "diesel_maj": "2026-12-07T09:29:00+00:00"
   },
   {
    "id": "68520004",
@@ -4988,8 +4988,8 @@
    "ville": "Burnhaupt-le-Haut",
    "sp95": 1.929,
    "sp95_maj": "2026-12-03T09:51:07+00:00",
-   "diesel": 2.041,
-   "diesel_maj": "2026-12-04T09:27:05+00:00"
+   "diesel": 2.039,
+   "diesel_maj": "2026-12-07T10:07:22+00:00"
   },
   {
    "id": "25450001",
@@ -5008,10 +5008,10 @@
    "lon": 5.956,
    "adresse": "14 rue Lacuzon",
    "ville": "Saint-Laurent-en-Grandvaux",
-   "sp95": 1.899,
-   "sp95_maj": "2026-12-02T08:16:03+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-02T08:16:03+00:00"
+   "sp95": 1.939,
+   "sp95_maj": "2026-12-07T09:13:22+00:00",
+   "diesel": 2.039,
+   "diesel_maj": "2026-12-07T09:13:21+00:00"
   },
   {
    "id": "74260002",
@@ -5030,10 +5030,10 @@
    "lon": 7.222,
    "adresse": "9 Route de Guebwiller",
    "ville": "Soultz-Haut-Rhin",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": null,
-   "diesel_maj": null
+   "sp95": 1.934,
+   "sp95_maj": "2026-12-07T13:56:11+00:00",
+   "diesel": 2.031,
+   "diesel_maj": "2026-12-07T13:56:11+00:00"
   },
   {
    "id": "25300006",
@@ -5066,18 +5066,7 @@
    "sp95": null,
    "sp95_maj": null,
    "diesel": 1.989,
-   "diesel_maj": "2026-12-06T08:54:55+00:00"
-  },
-  {
-   "id": "74270006",
-   "lat": 46.016,
-   "lon": 5.944,
-   "adresse": "ZA DES BONNETS",
-   "ville": "Musièges",
-   "sp95": 1.871,
-   "sp95_maj": "2026-11-25T09:20:32+00:00",
-   "diesel": 1.965,
-   "diesel_maj": "2026-11-25T09:20:32+00:00"
+   "diesel_maj": "2026-12-07T11:18:54+00:00"
   },
   {
    "id": "70190005",
@@ -5091,15 +5080,26 @@
    "diesel_maj": "2026-12-05T10:36:56+00:00"
   },
   {
+   "id": "74270006",
+   "lat": 46.016,
+   "lon": 5.944,
+   "adresse": "ZA DES BONNETS",
+   "ville": "Musièges",
+   "sp95": 1.869,
+   "sp95_maj": "2026-12-07T08:12:27+00:00",
+   "diesel": 1.923,
+   "diesel_maj": "2026-12-07T08:12:27+00:00"
+  },
+  {
    "id": "74100005",
    "lat": 46.194,
    "lon": 6.241,
    "adresse": "6 Route des Vallées",
    "ville": "Annemasse",
-   "sp95": 1.884,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.072,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95": 1.894,
+   "sp95_maj": "2026-12-07T16:40:00+00:00",
+   "diesel": 2.087,
+   "diesel_maj": "2026-12-07T16:40:00+00:00"
   },
   {
    "id": "74800002",
@@ -5108,9 +5108,9 @@
    "adresse": "3515 Avenue du Mont-Blanc",
    "ville": "Saint-Pierre-en-Faucigny",
    "sp95": 1.902,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.076,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95_maj": "2026-12-07T10:06:00+00:00",
+   "diesel": 2.092,
+   "diesel_maj": "2026-12-07T10:06:00+00:00"
   },
   {
    "id": "25150002",
@@ -5118,10 +5118,10 @@
    "lon": 6.77,
    "adresse": "26 Rue des Bouleaux",
    "ville": "Pont-de-Roide-Vermondans",
-   "sp95": 1.969,
-   "sp95_maj": "2026-12-01T14:10:03+00:00",
-   "diesel": 1.982,
-   "diesel_maj": "2026-12-04T16:09:29+00:00"
+   "sp95": 1.945,
+   "sp95_maj": "2026-12-07T14:41:58+00:00",
+   "diesel": 1.946,
+   "diesel_maj": "2026-12-07T14:41:57+00:00"
   },
   {
    "id": "25200001",
@@ -5130,20 +5130,9 @@
    "adresse": "ROUTE DE BETHONCOURT",
    "ville": "Montbéliard",
    "sp95": 1.949,
-   "sp95_maj": "2026-12-04T11:36:08+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T11:36:08+00:00"
-  },
-  {
-   "id": "68127002",
-   "lat": 47.95,
-   "lon": 7.375,
-   "adresse": "2 RUE DES ALPES",
-   "ville": "Niederentzen",
-   "sp95": 1.899,
-   "sp95_maj": "2026-11-27T08:21:27+00:00",
-   "diesel": 2.089,
-   "diesel_maj": "2026-11-27T08:21:27+00:00"
+   "sp95_maj": "2026-12-07T10:17:03+00:00",
+   "diesel": 2.03,
+   "diesel_maj": "2026-12-07T10:17:03+00:00"
   },
   {
    "id": "25022001",
@@ -5155,6 +5144,17 @@
    "sp95_maj": "2026-12-06T00:43:00+00:00",
    "diesel": 2.009,
    "diesel_maj": "2026-12-06T00:43:00+00:00"
+  },
+  {
+   "id": "68127002",
+   "lat": 47.95,
+   "lon": 7.375,
+   "adresse": "2 RUE DES ALPES",
+   "ville": "Niederentzen",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-07T09:45:40+00:00"
   },
   {
    "id": "68540001",
@@ -5174,9 +5174,9 @@
    "adresse": "6 Rue de Châtillon",
    "ville": "École-Valentin",
    "sp95": 1.949,
-   "sp95_maj": "2026-12-04T22:42:00+00:00",
-   "diesel": 2.068,
-   "diesel_maj": "2026-12-04T22:42:00+00:00"
+   "sp95_maj": "2026-12-06T22:42:00+00:00",
+   "diesel": 2.031,
+   "diesel_maj": "2026-12-06T22:42:00+00:00"
   },
   {
    "id": "39300008",
@@ -5186,8 +5186,8 @@
    "ville": "Champagnole",
    "sp95": 1.895,
    "sp95_maj": "2026-12-05T12:17:04+00:00",
-   "diesel": 1.995,
-   "diesel_maj": "2026-12-05T12:17:04+00:00"
+   "diesel": 1.979,
+   "diesel_maj": "2026-12-07T10:26:28+00:00"
   },
   {
    "id": "25290005",
@@ -5250,10 +5250,10 @@
    "lon": 7.552,
    "adresse": "125 RUE DE MULHOUSE",
    "ville": "Saint-Louis",
-   "sp95": null,
-   "sp95_maj": null,
-   "diesel": null,
-   "diesel_maj": null
+   "sp95": 1.953,
+   "sp95_maj": "2026-12-07T13:10:24+00:00",
+   "diesel": 2.079,
+   "diesel_maj": "2026-12-07T13:10:24+00:00"
   },
   {
    "id": "68200020",
@@ -5273,9 +5273,20 @@
    "adresse": "STATION TOTAL RN.203",
    "ville": "Argonay",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-05T08:13:44+00:00",
+   "sp95_maj": "2026-12-07T06:54:40+00:00",
    "diesel": 2.147,
-   "diesel_maj": "2026-12-05T08:13:44+00:00"
+   "diesel_maj": "2026-12-07T06:54:39+00:00"
+  },
+  {
+   "id": "74230004",
+   "lat": 45.908,
+   "lon": 6.365,
+   "adresse": "Lieu-dit Les Perrils",
+   "ville": "Les Villards-sur-Thônes",
+   "sp95": 1.969,
+   "sp95_maj": "2026-12-07T17:21:19+00:00",
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-07T17:21:19+00:00"
   },
   {
    "id": "88160002",
@@ -5289,24 +5300,13 @@
    "diesel_maj": "2026-12-05T07:01:07+00:00"
   },
   {
-   "id": "74230004",
-   "lat": 45.908,
-   "lon": 6.365,
-   "adresse": "Lieu-dit Les Perrils",
-   "ville": "Les Villards-sur-Thônes",
-   "sp95": 1.969,
-   "sp95_maj": "2026-11-27T11:41:54+00:00",
-   "diesel": 2.089,
-   "diesel_maj": "2026-11-27T11:41:54+00:00"
-  },
-  {
    "id": "74420001",
    "lat": 46.208,
    "lon": 6.403,
    "adresse": "191 Rue Vallée Verte",
    "ville": "Boëge",
-   "sp95": 2.02,
-   "sp95_maj": "2026-11-25T10:45:45+00:00",
+   "sp95": null,
+   "sp95_maj": null,
    "diesel": 2.14,
    "diesel_maj": "2026-12-01T11:07:23+00:00"
   },
@@ -5317,9 +5317,9 @@
    "adresse": "36 GRANDE RUE",
    "ville": "Champagney",
    "sp95": 1.899,
-   "sp95_maj": "2026-12-03T11:02:46+00:00",
-   "diesel": 1.991,
-   "diesel_maj": "2026-12-03T11:02:46+00:00"
+   "sp95_maj": "2026-12-07T13:46:49+00:00",
+   "diesel": 1.938,
+   "diesel_maj": "2026-12-07T13:46:49+00:00"
   },
   {
    "id": "70000007",
@@ -5333,6 +5333,17 @@
    "diesel_maj": "2026-11-27T08:46:07+00:00"
   },
   {
+   "id": "74500012",
+   "lat": 46.39,
+   "lon": 6.525,
+   "adresse": "RUE DE CARTHERAY",
+   "ville": "Publier",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
+  },
+  {
    "id": "74700006",
    "lat": 45.93272,
    "lon": 6.63771,
@@ -5344,26 +5355,15 @@
    "diesel_maj": "2026-12-02T00:01:00+00:00"
   },
   {
-   "id": "74500012",
-   "lat": 46.39,
-   "lon": 6.525,
-   "adresse": "RUE DE CARTHERAY",
-   "ville": "Publier",
-   "sp95": 1.899,
-   "sp95_maj": "2026-12-05T11:27:12+00:00",
-   "diesel": 2.013,
-   "diesel_maj": "2026-12-05T11:27:12+00:00"
-  },
-  {
    "id": "1630003",
    "lat": 46.26326,
    "lon": 6.0295,
    "adresse": "148 Rue des Chalets",
    "ville": "Saint-Genis-Pouilly",
-   "sp95": 1.875,
-   "sp95_maj": "2026-12-04T09:18:08+00:00",
-   "diesel": 1.985,
-   "diesel_maj": "2026-12-03T08:50:51+00:00"
+   "sp95": 1.879,
+   "sp95_maj": "2026-12-07T08:49:06+00:00",
+   "diesel": 1.979,
+   "diesel_maj": "2026-12-07T08:49:05+00:00"
   },
   {
    "id": "90000002",
@@ -5373,8 +5373,8 @@
    "ville": "Belfort",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 2.11,
-   "diesel_maj": "2026-12-03T16:05:31+00:00"
+   "diesel": 2.08,
+   "diesel_maj": "2026-12-07T09:01:09+00:00"
   },
   {
    "id": "68310001",
@@ -5395,8 +5395,8 @@
    "ville": "Port",
    "sp95": 1.909,
    "sp95_maj": "2026-11-30T08:31:36+00:00",
-   "diesel": 2.019,
-   "diesel_maj": "2026-12-04T08:10:57+00:00"
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-07T08:16:17+00:00"
   },
   {
    "id": "70230001",
@@ -5432,6 +5432,17 @@
    "diesel_maj": "2026-12-02T06:46:37+00:00"
   },
   {
+   "id": "25300002",
+   "lat": 46.909,
+   "lon": 6.335,
+   "adresse": "1 Rue de la Fée Verte",
+   "ville": "Pontarlier",
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
+  },
+  {
    "id": "74230006",
    "lat": 45.882,
    "lon": 6.323,
@@ -5441,28 +5452,6 @@
    "sp95_maj": "2026-12-03T14:06:17+00:00",
    "diesel": 2.159,
    "diesel_maj": "2026-12-03T14:06:17+00:00"
-  },
-  {
-   "id": "25300002",
-   "lat": 46.909,
-   "lon": 6.335,
-   "adresse": "1 Rue de la Fée Verte",
-   "ville": "Pontarlier",
-   "sp95": 1.989,
-   "sp95_maj": "2026-12-03T06:24:57+00:00",
-   "diesel": null,
-   "diesel_maj": null
-  },
-  {
-   "id": "74960005",
-   "lat": 45.892,
-   "lon": 6.092,
-   "adresse": "60 Route des Creuses",
-   "ville": "Annecy",
-   "sp95": 1.924,
-   "sp95_maj": "2026-12-06T01:18:00+00:00",
-   "diesel": 2.049,
-   "diesel_maj": "2026-12-06T01:18:00+00:00"
   },
   {
    "id": "88360002",
@@ -5476,15 +5465,15 @@
    "diesel_maj": "2026-12-04T13:21:39+00:00"
   },
   {
-   "id": "1210003",
-   "lat": 46.244,
-   "lon": 6.095,
-   "adresse": "Route de Meyrin",
-   "ville": "Ferney-Voltaire",
-   "sp95": 1.889,
-   "sp95_maj": "2026-12-03T08:51:53+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-03T08:51:53+00:00"
+   "id": "74960005",
+   "lat": 45.892,
+   "lon": 6.092,
+   "adresse": "60 Route des Creuses",
+   "ville": "Annecy",
+   "sp95": 1.922,
+   "sp95_maj": "2026-12-07T09:30:00+00:00",
+   "diesel": 2.044,
+   "diesel_maj": "2026-12-07T09:30:00+00:00"
   },
   {
    "id": "68440003",
@@ -5492,10 +5481,21 @@
    "lon": 7.41706,
    "adresse": "63 rue du Général de Gaulle",
    "ville": "Habsheim",
-   "sp95": 1.899,
-   "sp95_maj": "2026-12-03T11:21:53+00:00",
-   "diesel": 2.059,
-   "diesel_maj": "2026-12-03T11:21:53+00:00"
+   "sp95": 1.959,
+   "sp95_maj": "2026-12-07T11:36:55+00:00",
+   "diesel": 2.039,
+   "diesel_maj": "2026-12-07T11:36:55+00:00"
+  },
+  {
+   "id": "1210003",
+   "lat": 46.244,
+   "lon": 6.095,
+   "adresse": "Route de Meyrin",
+   "ville": "Ferney-Voltaire",
+   "sp95": 1.898,
+   "sp95_maj": "2026-12-07T10:39:17+00:00",
+   "diesel": 1.999,
+   "diesel_maj": "2026-12-03T08:51:53+00:00"
   },
   {
    "id": "25200007",
@@ -5537,9 +5537,9 @@
    "adresse": "ROUTE DE LYON",
    "ville": "Beure",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-06T08:00:00+00:00",
+   "sp95_maj": "2026-12-07T08:00:00+00:00",
    "diesel": 2.099,
-   "diesel_maj": "2026-12-06T08:00:00+00:00"
+   "diesel_maj": "2026-12-07T08:00:00+00:00"
   },
   {
    "id": "1260002",
@@ -5570,9 +5570,9 @@
    "adresse": "50 Boulevard Léon Blum",
    "ville": "Besançon",
    "sp95": 1.913,
-   "sp95_maj": "2026-12-05T07:31:00+00:00",
-   "diesel": 2.098,
-   "diesel_maj": "2026-12-05T07:31:00+00:00"
+   "sp95_maj": "2026-12-07T10:06:00+00:00",
+   "diesel": 2.113,
+   "diesel_maj": "2026-12-07T10:06:00+00:00"
   },
   {
    "id": "39130010",
@@ -5581,9 +5581,9 @@
    "adresse": "2 GRANDE RUE",
    "ville": "Clairvaux-les-Lacs",
    "sp95": 1.916,
-   "sp95_maj": "2026-12-03T07:29:52+00:00",
-   "diesel": 2.089,
-   "diesel_maj": "2026-12-03T07:29:52+00:00"
+   "sp95_maj": "2026-12-07T07:20:04+00:00",
+   "diesel": 2.076,
+   "diesel_maj": "2026-12-07T07:20:04+00:00"
   },
   {
    "id": "70130002",
@@ -5603,9 +5603,9 @@
    "adresse": "CD 38 RUE DES VOSGES",
    "ville": "Illzach",
    "sp95": 1.969,
-   "sp95_maj": "2026-12-05T20:00:00+00:00",
+   "sp95_maj": "2026-12-06T20:00:00+00:00",
    "diesel": 2.099,
-   "diesel_maj": "2026-12-05T20:00:00+00:00"
+   "diesel_maj": "2026-12-06T20:00:00+00:00"
   },
   {
    "id": "25750002",
@@ -5647,9 +5647,9 @@
    "adresse": "184 ROUTE DE BELFORT",
    "ville": "Mulhouse",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-06T06:00:00+00:00",
+   "sp95_maj": "2026-12-07T06:00:00+00:00",
    "diesel": 2.129,
-   "diesel_maj": "2026-12-06T06:00:00+00:00"
+   "diesel_maj": "2026-12-07T06:00:00+00:00"
   },
   {
    "id": "90400001",
@@ -5657,10 +5657,10 @@
    "lon": 6.86124,
    "adresse": "Route de montbéliard",
    "ville": "Andelnans",
-   "sp95": 1.901,
-   "sp95_maj": "2026-12-04T11:04:19+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-04T11:04:19+00:00"
+   "sp95": 1.906,
+   "sp95_maj": "2026-12-07T10:23:39+00:00",
+   "diesel": 2.045,
+   "diesel_maj": "2026-12-07T10:23:38+00:00"
   },
   {
    "id": "74270005",
@@ -5679,8 +5679,8 @@
    "lon": 6.57309,
    "adresse": "7 AVENUE DES BOCQUIES",
    "ville": "Évian-les-Bains",
-   "sp95": 1.969,
-   "sp95_maj": "2026-11-24T00:01:00+00:00",
+   "sp95": 1.959,
+   "sp95_maj": "2026-12-07T13:56:28+00:00",
    "diesel": 2.129,
    "diesel_maj": "2026-11-30T10:46:17+00:00"
   },
@@ -5718,26 +5718,15 @@
    "diesel_maj": "2026-12-05T05:06:23+00:00"
   },
   {
-   "id": "90000013",
-   "lat": 47.631,
-   "lon": 6.867,
-   "adresse": "AVENUE D'ALTKIRCH",
-   "ville": "Belfort",
-   "sp95": 1.99,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
-   "diesel": 2.114,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
-  },
-  {
    "id": "68200026",
    "lat": 47.777,
    "lon": 7.335,
    "adresse": "170, Rue des Romains",
    "ville": "Mulhouse",
    "sp95": 1.888,
-   "sp95_maj": "2026-12-03T12:00:00+00:00",
-   "diesel": 1.999,
-   "diesel_maj": "2026-12-05T10:42:57+00:00"
+   "sp95_maj": "2026-12-07T11:30:00+00:00",
+   "diesel": 1.99,
+   "diesel_maj": "2026-12-07T11:30:00+00:00"
   },
   {
    "id": "74140003",
@@ -5749,6 +5738,17 @@
    "sp95_maj": "2026-12-04T13:47:55+00:00",
    "diesel": 2.009,
    "diesel_maj": "2026-12-04T13:47:54+00:00"
+  },
+  {
+   "id": "90000013",
+   "lat": 47.631,
+   "lon": 6.867,
+   "adresse": "AVENUE D'ALTKIRCH",
+   "ville": "Belfort",
+   "sp95": 1.99,
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
+   "diesel": 2.114,
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "39700015",
@@ -5789,10 +5789,10 @@
    "lon": 6.42091,
    "adresse": "61 rue des Grebes Huppés",
    "ville": "Bonneville",
-   "sp95": 1.923,
-   "sp95_maj": "2026-12-04T07:45:02+00:00",
-   "diesel": 2.019,
-   "diesel_maj": "2026-12-04T07:45:02+00:00"
+   "sp95": 1.929,
+   "sp95_maj": "2026-12-07T07:38:12+00:00",
+   "diesel": 2.023,
+   "diesel_maj": "2026-12-07T07:38:11+00:00"
   },
   {
    "id": "70180003",
@@ -5813,8 +5813,8 @@
    "ville": "Montreux-Château",
    "sp95": 1.939,
    "sp95_maj": "2026-11-24T18:28:13+00:00",
-   "diesel": 2.079,
-   "diesel_maj": "2026-12-04T21:57:28+00:00"
+   "diesel": 2.069,
+   "diesel_maj": "2026-12-07T08:10:22+00:00"
   },
   {
    "id": "70170003",
@@ -5834,9 +5834,9 @@
    "adresse": "316 Route de Conliège",
    "ville": "Perrigny",
    "sp95": 1.99,
-   "sp95_maj": "2026-12-03T15:33:32+00:00",
-   "diesel": 2.099,
-   "diesel_maj": "2026-12-03T15:33:32+00:00"
+   "sp95_maj": "2026-12-07T07:10:05+00:00",
+   "diesel": 2.134,
+   "diesel_maj": "2026-12-07T07:10:05+00:00"
   },
   {
    "id": "39200007",
@@ -5856,9 +5856,9 @@
    "adresse": "20 ROUTE DES CREUSES",
    "ville": "Annecy",
    "sp95": 1.999,
-   "sp95_maj": "2026-12-05T21:00:00+00:00",
+   "sp95_maj": "2026-12-06T21:00:00+00:00",
    "diesel": 2.129,
-   "diesel_maj": "2026-12-05T21:00:00+00:00"
+   "diesel_maj": "2026-12-06T21:00:00+00:00"
   },
   {
    "id": "74930003",
@@ -5891,7 +5891,7 @@
    "sp95": null,
    "sp95_maj": null,
    "diesel": 2.031,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "diesel_maj": "2026-12-07T00:01:00+00:00"
   },
   {
    "id": "1100007",
@@ -5900,7 +5900,7 @@
    "adresse": "174 COURS DE VERDUN",
    "ville": "Oyonnax",
    "sp95": 1.875,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
+   "sp95_maj": "2026-12-07T00:01:00+00:00",
    "diesel": null,
    "diesel_maj": null
   },
@@ -5923,8 +5923,8 @@
    "ville": "Pfastatt",
    "sp95": null,
    "sp95_maj": null,
-   "diesel": 2.029,
-   "diesel_maj": "2026-12-05T00:00:00+00:00"
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "74100010",
@@ -5932,10 +5932,10 @@
    "lon": 6.231,
    "adresse": "66 ROUTE D'ETREMBIERES",
    "ville": "Annemasse",
-   "sp95": 1.864,
-   "sp95_maj": "2026-12-06T00:01:00+00:00",
-   "diesel": 1.966,
-   "diesel_maj": "2026-12-06T00:01:00+00:00"
+   "sp95": null,
+   "sp95_maj": null,
+   "diesel": null,
+   "diesel_maj": null
   },
   {
    "id": "74220002",
@@ -5949,17 +5949,6 @@
    "diesel_maj": "2026-11-21T10:25:52+00:00"
   },
   {
-   "id": "68330001",
-   "lat": 47.59169,
-   "lon": 7.57614,
-   "adresse": "17 Route de St Louis",
-   "ville": "Huningue",
-   "sp95": 1.985,
-   "sp95_maj": "2026-12-04T10:54:02+00:00",
-   "diesel": 2.109,
-   "diesel_maj": "2026-12-04T10:54:02+00:00"
-  },
-  {
    "id": "70200001",
    "lat": 47.67909,
    "lon": 6.50168,
@@ -5969,6 +5958,17 @@
    "sp95_maj": "2026-12-02T13:21:57+00:00",
    "diesel": 2.01,
    "diesel_maj": "2026-11-30T13:59:32+00:00"
+  },
+  {
+   "id": "68330001",
+   "lat": 47.59169,
+   "lon": 7.57614,
+   "adresse": "17 Route de St Louis",
+   "ville": "Huningue",
+   "sp95": 1.957,
+   "sp95_maj": "2026-12-07T11:33:14+00:00",
+   "diesel": 2.087,
+   "diesel_maj": "2026-12-07T11:33:14+00:00"
   },
   {
    "id": "68880001",
