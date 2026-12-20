@@ -1,15 +1,15 @@
 {
- "genere_le": "2026-11-20",
+ "genere_le": "2026-12-20",
  "basket_version": 2,
  "fx": {
   "jour": {
-   "date": "2026-11-20",
-   "eur_chf": 0.9223
+   "date": "2026-12-18",
+   "eur_chf": 0.9293
   },
   "source": "BCE, taux de référence EUR/CHF"
  },
  "officiel": {
-  "mois": "2026-10",
+  "mois": "2026-11",
   "produits": [
    {
     "id": "bananes",
@@ -20,11 +20,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 2.55,
-    "fr_eur": 2.07,
-    "fr_chf": 1.92,
-    "ecart": 32.7,
+    "mois": "2026-11",
+    "ch": 2.49,
+    "fr_eur": 2.1,
+    "fr_chf": 1.93,
+    "ecart": 29.0,
     "sources": {
      "ofag": [
       "Bananes"
@@ -47,11 +47,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 2.96,
-    "fr_eur": 3.01,
-    "fr_chf": 2.79,
-    "ecart": 5.9,
+    "mois": "2026-11",
+    "ch": 2.92,
+    "fr_eur": 3.14,
+    "fr_chf": 2.89,
+    "ecart": 1.0,
     "sources": {
      "ofag": [
       "Pommes Golden I",
@@ -76,11 +76,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 3.69,
-    "fr_eur": 3.81,
-    "fr_chf": 3.54,
-    "ecart": 4.2,
+    "mois": "2026-11",
+    "ch": 3.54,
+    "fr_eur": 3.99,
+    "fr_chf": 3.67,
+    "ecart": -3.6,
     "sources": {
      "ofag": [
       "Poires Conférence I",
@@ -104,11 +104,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 2.48,
-    "fr_eur": 4.55,
-    "fr_chf": 4.22,
-    "ecart": -41.3,
+    "mois": "2026-11",
+    "ch": 2.29,
+    "fr_eur": 3.75,
+    "fr_chf": 3.45,
+    "ecart": -33.6,
     "sources": {
      "ofag": [
       "Clémentines"
@@ -131,11 +131,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 1.58,
-    "fr_eur": 2.83,
-    "fr_chf": 2.63,
-    "ecart": -39.9,
+    "mois": "2026-11",
+    "ch": 1.24,
+    "fr_eur": 2.8,
+    "fr_chf": 2.57,
+    "ecart": -51.8,
     "sources": {
      "ofag": [
       "Oranges blondes"
@@ -158,11 +158,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 4.46,
-    "fr_eur": 4.25,
-    "fr_chf": 3.94,
-    "ecart": 13.2,
+    "mois": "2026-11",
+    "ch": 4.35,
+    "fr_eur": 4.24,
+    "fr_chf": 3.9,
+    "ecart": 11.6,
     "sources": {
      "ofag": [
       "Tomates grappes",
@@ -186,11 +186,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 2.03,
-    "fr_eur": 2.18,
-    "fr_chf": 2.02,
-    "ecart": 0.3,
+    "mois": "2026-11",
+    "ch": 1.84,
+    "fr_eur": 2.1,
+    "fr_chf": 1.93,
+    "ecart": -4.7,
     "sources": {
      "ofag": [
       "Carottes"
@@ -213,11 +213,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 2.97,
-    "fr_eur": 2.88,
-    "fr_chf": 2.67,
-    "ecart": 11.1,
+    "mois": "2026-11",
+    "ch": 2.34,
+    "fr_eur": 2.89,
+    "fr_chf": 2.66,
+    "ecart": -11.9,
     "sources": {
      "ofag": [
       "Courgettes"
@@ -240,11 +240,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 8.8,
-    "fr_eur": 6.55,
-    "fr_chf": 6.08,
-    "ecart": 44.7,
+    "mois": "2026-11",
+    "ch": 8.79,
+    "fr_eur": 6.63,
+    "fr_chf": 6.1,
+    "ecart": 44.2,
     "sources": {
      "ofag": [
       "Champignons de Paris"
@@ -267,11 +267,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 1.75,
+    "mois": "2026-11",
+    "ch": 1.6,
     "fr_eur": 2.82,
-    "fr_chf": 2.62,
-    "ecart": -33.1,
+    "fr_chf": 2.59,
+    "ecart": -38.3,
     "sources": {
      "ofag": [
       "Oignons jaunes"
@@ -294,11 +294,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 4.58,
-    "fr_eur": 3.21,
-    "fr_chf": 2.98,
-    "ecart": 53.7,
+    "mois": "2026-11",
+    "ch": 4.46,
+    "fr_eur": 3.04,
+    "fr_chf": 2.8,
+    "ecart": 59.6,
     "sources": {
      "ofag": [
       "Poireau vert"
@@ -321,11 +321,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 4.0,
-    "fr_eur": 4.26,
-    "fr_chf": 3.95,
-    "ecart": 1.2,
+    "mois": "2026-11",
+    "ch": 5.56,
+    "fr_eur": 4.34,
+    "fr_chf": 3.99,
+    "ecart": 39.3,
     "sources": {
      "ofag": [
       "Chicorée Witloof"
@@ -348,11 +348,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 4.09,
-    "fr_eur": 4.89,
-    "fr_chf": 4.54,
-    "ecart": -9.9,
+    "mois": "2026-11",
+    "ch": 4.33,
+    "fr_eur": 4.98,
+    "fr_chf": 4.58,
+    "ecart": -5.4,
     "sources": {
      "ofag": [
       "Poivrons"
@@ -375,11 +375,11 @@
     "in_total": true,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
-    "ch": 1.6,
-    "fr_eur": 1.97,
-    "fr_chf": 1.83,
-    "ecart": -12.5,
+    "mois": "2026-11",
+    "ch": 1.67,
+    "fr_eur": 1.95,
+    "fr_chf": 1.79,
+    "ecart": -6.9,
     "sources": {
      "ofag": [
       "Chair ferme : vert",
@@ -403,11 +403,11 @@
     "in_total": false,
     "groupe": "fl",
     "estime": false,
-    "mois": "2026-10",
+    "mois": "2026-11",
     "ch": 2.38,
-    "fr_eur": 4.12,
-    "fr_chf": 3.82,
-    "ecart": -37.8,
+    "fr_eur": 4.13,
+    "fr_chf": 3.8,
+    "ecart": -37.3,
     "sources": {
      "ofag": [
       "Pain mi-blanc , non bio, moyenne"
@@ -430,11 +430,11 @@
     "in_total": true,
     "groupe": "cremerie",
     "estime": true,
-    "mois": "2026-09",
-    "ch": 1.68,
+    "mois": "2026-11",
+    "ch": 1.7,
     "fr_eur": 1.16,
-    "fr_chf": 1.09,
-    "ecart": 53.6,
+    "fr_chf": 1.07,
+    "ecart": 59.5,
     "sources": {
      "ofag": [
       "Lait drink UHT"
@@ -460,11 +460,11 @@
     "in_total": true,
     "groupe": "cremerie",
     "estime": true,
-    "mois": "2026-09",
-    "ch": 20.34,
-    "fr_eur": 12.05,
-    "fr_chf": 11.36,
-    "ecart": 78.9,
+    "mois": "2026-11",
+    "ch": 20.5,
+    "fr_eur": 11.99,
+    "fr_chf": 11.02,
+    "ecart": 86.0,
     "sources": {
      "ofag": [
       "Beurre de choix"
@@ -490,11 +490,11 @@
     "in_total": true,
     "groupe": "cremerie",
     "estime": true,
-    "mois": "2026-09",
-    "ch": 15.82,
-    "fr_eur": 10.85,
-    "fr_chf": 10.23,
-    "ecart": 54.6,
+    "mois": "2026-11",
+    "ch": 16.71,
+    "fr_eur": 10.84,
+    "fr_chf": 9.97,
+    "ecart": 67.7,
     "sources": {
      "ofag": [
       "Emmentaler doux"
@@ -520,11 +520,11 @@
     "in_total": true,
     "groupe": "cremerie",
     "estime": true,
-    "mois": "2026-09",
-    "ch": 3.24,
+    "mois": "2026-11",
+    "ch": 3.37,
     "fr_eur": 1.78,
-    "fr_chf": 1.68,
-    "ecart": 92.9,
+    "fr_chf": 1.64,
+    "ecart": 105.3,
     "sources": {
      "ofag": [
       "Yogourt nature"
@@ -550,11 +550,11 @@
     "in_total": true,
     "groupe": "cremerie",
     "estime": true,
-    "mois": "2026-10",
+    "mois": "2026-11",
     "ch": 5.21,
-    "fr_eur": 2.97,
-    "fr_chf": 2.75,
-    "ecart": 89.2,
+    "fr_eur": 2.94,
+    "fr_chf": 2.7,
+    "ecart": 92.8,
     "sources": {
      "ofag": [
       "Huile de tournesol, non bio, import"
@@ -573,15 +573,15 @@
    }
   ],
   "dernier": {
-   "m": "2026-10",
-   "fx": 0.92819,
+   "m": "2026-11",
+   "fx": 0.91948,
    "n": 14,
-   "ch": 33.48,
-   "fr": 34.26,
-   "ecart": -2.3,
+   "ch": 33.04,
+   "fr": 33.37,
+   "ecart": -1.0,
    "cats": {
-    "Fruits": -12.5,
-    "Légumes": 5.4
+    "Fruits": -13.9,
+    "Légumes": 8.4
    }
   }
  },
@@ -599,17 +599,17 @@
     "M-Classic M-Classic · Entrecôte de bœuf  — 44.50/kg",
     "Migros Migros · Entrecôte de bœuf  — 45.00/kg",
     "Migros Migros · Entrecôte de bœuf — 50.00/kg",
-    "Entrecôte de bœuf · De la région — 78.00/kg",
+    "Migros Migros · Entrecôte de bœuf — 50.00/kg",
     "Entrecôte de bœuf — 79.50/kg",
     "Entrecôte de bœuf · De la région — 79.50/kg",
     "Sélection Sélection · Entrecôte — 79.50/kg",
     "Weiderind Weiderind · Entrecôte de bœuf · De la région — 84.00/kg"
    ],
-   "fr_eur": 32.52,
-   "fr_mois": "2026-10",
-   "fr_chf": 30.18,
+   "fr_eur": 32.33,
+   "fr_mois": "2026-11",
+   "fr_chf": 29.73,
    "insee": "000442435",
-   "ecart": 163.4
+   "ecart": 167.4
   },
   {
    "id": "veau",
@@ -624,9 +624,9 @@
     "Migros Migros · Escalope à la chair à saucisse de veau · De la région — 29.50/kg",
     "Escalopes de veau Qualivo · De la région — 86.00/kg"
    ],
-   "fr_eur": 29.61,
-   "fr_mois": "2026-10",
-   "fr_chf": 27.48,
+   "fr_eur": 29.88,
+   "fr_mois": "2026-11",
+   "fr_chf": 27.47,
    "insee": "000442441",
    "ecart": 110.2,
    "reprise": "2026-10-25"
@@ -636,25 +636,25 @@
    "label": "Rôti de porc",
    "unit": "kg",
    "qty": 0.4,
-   "ch": 20.89,
-   "ch_migros": 20.89,
+   "ch": 19.29,
+   "ch_migros": 19.29,
    "ajustement_discount": 0.0,
-   "ch_n": 16,
+   "ch_n": 17,
    "ch_produits": [
     "M-Budget M-Budget · saucisse à rôtir de porc — 10.13/kg",
-    "Saucisse à rôtir de porc · De la région — 14.20/kg",
+    "Saucisse à rôtir de porc · De la région — 12.86/kg",
+    "Saucisse à rôtir de porc · De la région — 14.21/kg",
     "Rôti de porc · De la région — 16.50/kg",
     "Saucisse à rôtir de porc · De la région — 18.75/kg",
     "Migros Migros · Saucisse à rôtir de porc — 18.79/kg",
     "Saucisse à rôtir de porc · De la région — 18.83/kg",
-    "Migros Migros · Saucisse à rôtir de porc — 19.09/kg",
-    "Saucisse à rôtir de porc · De la région — 19.29/kg"
+    "Migros Migros · Saucisse à rôtir de porc — 19.09/kg"
    ],
-   "fr_eur": 14.03,
-   "fr_mois": "2026-10",
-   "fr_chf": 13.02,
+   "fr_eur": 13.84,
+   "fr_mois": "2026-11",
+   "fr_chf": 12.73,
    "insee": "000442448",
-   "ecart": 60.4
+   "ecart": 51.5
   },
   {
    "id": "jambon",
@@ -667,17 +667,17 @@
    "ch_n": 6,
    "ch_produits": [
     "Da Emilio Da Emilio · Pinsa · au jambon cuit — 18.06/kg",
-    "Jambonneau · De la région, cuit — 23.00/kg",
+    "Jambonneau · De la région, cuit — 24.50/kg",
     "Tradition Tradition · Jambon cuit — 37.50/kg",
     "Rapelli Rapelli · Jambon cuit de cuisse Puccini — 39.29/kg",
     "Spécialité Suisse Spécialité Suisse · Jambon cuit · De la région — 45.00/kg",
     "Jambon cuit de bœuf · De la région — 55.00/kg"
    ],
-   "fr_eur": 19.7,
-   "fr_mois": "2026-10",
-   "fr_chf": 18.29,
+   "fr_eur": 19.77,
+   "fr_mois": "2026-11",
+   "fr_chf": 18.18,
    "insee": "000849397",
-   "ecart": 109.9
+   "ecart": 111.2
   }
  ],
  "marques": [
@@ -686,21 +686,21 @@
    "label": "Nutella",
    "unit": "kg",
    "qty": 0.75,
-   "ch_unit": 7.3333,
-   "ch_produit": "Nutella Nutella · Pâte à tartiner (0.75 kg) à 5.50",
-   "ch_url": "https://www.migros.ch/fr/product/151212300000",
+   "ch_unit": 6.6,
+   "ch_produit": "Nutella Nutella · Pâte à tartiner (1 kg) à 6.60",
+   "ch_url": "https://www.migros.ch/fr/product/151210200000",
    "fr_unit_eur": 7.147,
-   "fr_n": 9,
+   "fr_n": 8,
    "fr_produit": "Pâte à tartiner Nutella noisettes et cacao - 750g 750g",
    "fr_prix_eur": 5.36,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
-   "fr_n_12m": 9,
+   "fr_n_12m": 8,
    "ean_fr": [
     "3017620421006"
    ],
-   "fr_unit_chf": 6.592,
-   "ecart": 11.2
+   "fr_unit_chf": 6.642,
+   "ecart": -0.6
   },
   {
    "id": "coca",
@@ -714,14 +714,14 @@
    "fr_n": 16,
    "fr_produit": "Coca-Cola goût original 1250ml",
    "fr_prix_eur": 2.15,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
    "fr_n_12m": 16,
    "ean_fr": [
     "5449000267412"
    ],
-   "fr_unit_chf": 1.586,
-   "ecart": 0.9
+   "fr_unit_chf": 1.598,
+   "ecart": 0.1
   },
   {
    "id": "redbull",
@@ -735,14 +735,14 @@
    "fr_n": 21,
    "fr_produit": "25 cl Red Bull - Energy Drink 250ml",
    "fr_prix_eur": 1.13,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
    "fr_n_12m": 21,
    "ean_fr": [
     "9002490205973"
    ],
-   "fr_unit_chf": 4.169,
-   "ecart": 43.9
+   "fr_unit_chf": 4.2,
+   "ecart": 42.9
   },
   {
    "id": "pringles",
@@ -756,35 +756,35 @@
    "fr_n": 18,
    "fr_produit": "Pringles Original 175g",
    "fr_prix_eur": 2.015,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
    "fr_n_12m": 18,
    "ean_fr": [
     "5053990156009"
    ],
-   "fr_unit_chf": 10.619,
-   "ecart": 68.0
+   "fr_unit_chf": 10.7,
+   "ecart": 66.7
   },
   {
    "id": "kinder",
    "label": "Kinder Bueno",
    "unit": "kg",
    "qty": 0.129,
-   "ch_unit": 34.8837,
-   "ch_produit": "Kinder Kinder · Bueno (0.043 kg) à 1.50",
-   "ch_url": "https://www.migros.ch/fr/product/101578400000",
+   "ch_unit": 19.7674,
+   "ch_produit": "Kinder Kinder · Bueno (0.43 kg) à 8.50",
+   "ch_url": "https://www.migros.ch/fr/product/101582600000",
    "fr_unit_eur": 20.543,
-   "fr_n": 23,
+   "fr_n": 20,
    "fr_produit": "Barre Chocolatée Kinder Bueno Chocolat au Lait 129g",
    "fr_prix_eur": 2.65,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
-   "fr_n_12m": 23,
+   "fr_n_12m": 20,
    "ean_fr": [
     "8000500025857"
    ],
-   "fr_unit_chf": 18.947,
-   "ecart": 84.1
+   "fr_unit_chf": 19.091,
+   "ecart": 3.5
   },
   {
    "id": "lindt",
@@ -795,17 +795,17 @@
    "ch_produit": "Excellence Lindt Excellence · Noir · 70% cacao (0.1 kg) à 4.80",
    "ch_url": "https://www.migros.ch/fr/product/100189700000",
    "fr_unit_eur": 30.9,
-   "fr_n": 7,
-   "fr_produit": "Cioccolato Fondente 78% 100g",
+   "fr_n": 8,
+   "fr_produit": "LINDT EXCELLENCE Smooth Dark 78% 100g",
    "fr_prix_eur": 3.09,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
-   "fr_n_12m": 7,
+   "fr_n_12m": 8,
    "ean_fr": [
     "3046920010047"
    ],
-   "fr_unit_chf": 28.499,
-   "ecart": 68.4
+   "fr_unit_chf": 28.715,
+   "ecart": 67.2
   },
   {
    "id": "oreo",
@@ -816,17 +816,17 @@
    "ch_produit": "Oreo Oreo · Original (0.154 kg) à 2.95",
    "ch_url": "https://www.migros.ch/fr/product/110561100000",
    "fr_unit_eur": 9.74,
-   "fr_n": 15,
+   "fr_n": 14,
    "fr_produit": "OREO ORIGINAL 154g",
    "fr_prix_eur": 1.5,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
-   "fr_n_12m": 15,
+   "fr_n_12m": 14,
    "ean_fr": [
     "7622300336738"
    ],
-   "fr_unit_chf": 8.983,
-   "ecart": 113.2
+   "fr_unit_chf": 9.051,
+   "ecart": 111.6
   },
   {
    "id": "babybel",
@@ -840,35 +840,35 @@
    "fr_n": 2,
    "fr_produit": "Babybel 264g",
    "fr_prix_eur": 4.815,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
    "fr_n_12m": 2,
    "ean_fr": [
     "3073781178005"
    ],
-   "fr_unit_chf": 16.822,
-   "ecart": 28.3
+   "fr_unit_chf": 16.95,
+   "ecart": 27.4
   },
   {
    "id": "evian",
    "label": "Evian (6 × 1,5 L)",
    "unit": "L",
    "qty": 3.0,
-   "ch_unit": 0.7222,
-   "ch_produit": "Evian Evian · Eau minérale (9 L) à 6.50",
+   "ch_unit": 0.7667,
+   "ch_produit": "Evian Evian · Eau minérale (9 L) à 6.90",
    "ch_url": "https://www.migros.ch/fr/product/120804900000",
    "fr_unit_eur": 0.412,
    "fr_n": 9,
    "fr_produit": "Evian 9000ml",
    "fr_prix_eur": 3.71,
-   "fr_depuis": "2025-11-20",
+   "fr_depuis": "2025-12-20",
    "fenetre_mois": 12,
    "fr_n_12m": 9,
    "ean_fr": [
     "3068320120263"
    ],
-   "fr_unit_chf": 0.38,
-   "ecart": 90.1
+   "fr_unit_chf": 0.383,
+   "ecart": 100.2
   },
   {
    "id": "pesto",
@@ -882,14 +882,14 @@
    "fr_n": 14,
    "fr_produit": "Barilla PESTO alla GENOVESE 190g",
    "fr_prix_eur": 2.49,
-   "fr_depuis": "2026-05-21",
+   "fr_depuis": "2026-06-20",
    "fenetre_mois": 6,
    "fr_n_12m": 19,
    "ean_fr": [
     "8076809513753"
    ],
-   "fr_unit_chf": 12.087,
-   "ecart": 69.8
+   "fr_unit_chf": 12.178,
+   "ecart": 68.6
   }
  ],
  "carburant": {
@@ -897,229 +897,229 @@
    "annemasse": {
     "n": 11,
     "moyenne": {
-     "sp95": 1.95,
-     "diesel": 2.135
+     "sp95": 1.924,
+     "diesel": 1.881
     },
     "min": {
-     "sp95": 1.899,
-     "diesel": 2.055
+     "sp95": 1.865,
+     "diesel": 1.799
     },
     "moyenne_chf": {
-     "sp95": 1.798,
-     "diesel": 1.969
+     "sp95": 1.788,
+     "diesel": 1.748
     },
     "min_chf": {
-     "sp95": 1.751,
-     "diesel": 1.895
+     "sp95": 1.733,
+     "diesel": 1.672
     }
    },
    "stjulien": {
     "n": 1,
     "moyenne": {
-     "sp95": 1.987,
-     "diesel": 2.117
+     "sp95": 1.914,
+     "diesel": 1.939
     },
     "min": {
-     "sp95": 1.987,
-     "diesel": 2.117
+     "sp95": 1.914,
+     "diesel": 1.939
     },
     "moyenne_chf": {
-     "sp95": 1.833,
-     "diesel": 1.953
+     "sp95": 1.779,
+     "diesel": 1.802
     },
     "min_chf": {
-     "sp95": 1.833,
-     "diesel": 1.953
+     "sp95": 1.779,
+     "diesel": 1.802
     }
    },
    "genisferney": {
     "n": 7,
     "moyenne": {
-     "sp95": 1.964,
-     "diesel": 2.131
+     "sp95": 1.939,
+     "diesel": 1.945
     },
     "min": {
-     "sp95": 1.894,
-     "diesel": 2.069
+     "sp95": 1.859,
+     "diesel": 1.819
     },
     "moyenne_chf": {
-     "sp95": 1.811,
-     "diesel": 1.965
+     "sp95": 1.802,
+     "diesel": 1.807
     },
     "min_chf": {
-     "sp95": 1.747,
-     "diesel": 1.908
+     "sp95": 1.728,
+     "diesel": 1.69
     }
    },
    "divonnegex": {
     "n": 5,
     "moyenne": {
-     "sp95": 1.961,
-     "diesel": 2.131
+     "sp95": 1.946,
+     "diesel": 1.921
     },
     "min": {
-     "sp95": 1.87,
-     "diesel": 2.03
+     "sp95": 1.855,
+     "diesel": 1.819
     },
     "moyenne_chf": {
-     "sp95": 1.809,
-     "diesel": 1.965
+     "sp95": 1.808,
+     "diesel": 1.785
     },
     "min_chf": {
-     "sp95": 1.725,
-     "diesel": 1.872
+     "sp95": 1.724,
+     "diesel": 1.69
     }
    },
    "thonon": {
     "n": 11,
     "moyenne": {
-     "sp95": 1.964,
-     "diesel": 2.166
+     "sp95": 1.925,
+     "diesel": 1.98
     },
     "min": {
-     "sp95": 1.885,
-     "diesel": 2.062
+     "sp95": 1.863,
+     "diesel": 1.825
     },
     "moyenne_chf": {
-     "sp95": 1.811,
-     "diesel": 1.998
+     "sp95": 1.789,
+     "diesel": 1.84
     },
     "min_chf": {
-     "sp95": 1.739,
-     "diesel": 1.902
+     "sp95": 1.731,
+     "diesel": 1.696
     }
    },
    "evian": {
     "n": 7,
     "moyenne": {
-     "sp95": 1.936,
-     "diesel": 2.121
+     "sp95": 1.901,
+     "diesel": 1.936
     },
     "min": {
-     "sp95": 1.885,
-     "diesel": 2.062
+     "sp95": 1.863,
+     "diesel": 1.825
     },
     "moyenne_chf": {
-     "sp95": 1.786,
-     "diesel": 1.956
+     "sp95": 1.767,
+     "diesel": 1.799
     },
     "min_chf": {
-     "sp95": 1.739,
-     "diesel": 1.902
+     "sp95": 1.731,
+     "diesel": 1.696
     }
    },
    "lesrousses": {
     "n": 6,
     "moyenne": {
-     "sp95": 2.111,
-     "diesel": 2.189
+     "sp95": 1.961,
+     "diesel": 1.949
     },
     "min": {
-     "sp95": 1.969,
-     "diesel": 2.099
+     "sp95": 1.889,
+     "diesel": 1.889
     },
     "moyenne_chf": {
-     "sp95": 1.947,
-     "diesel": 2.019
+     "sp95": 1.822,
+     "diesel": 1.811
     },
     "min_chf": {
-     "sp95": 1.816,
-     "diesel": 1.936
+     "sp95": 1.755,
+     "diesel": 1.755
     }
    },
    "jougne": {
     "n": 1,
     "moyenne": {
-     "sp95": 1.968,
-     "diesel": 2.092
+     "sp95": 1.884,
+     "diesel": 1.865
     },
     "min": {
-     "sp95": 1.968,
-     "diesel": 2.092
+     "sp95": 1.884,
+     "diesel": 1.865
     },
     "moyenne_chf": {
-     "sp95": 1.815,
-     "diesel": 1.929
+     "sp95": 1.751,
+     "diesel": 1.733
     },
     "min_chf": {
-     "sp95": 1.815,
-     "diesel": 1.929
+     "sp95": 1.751,
+     "diesel": 1.733
     }
    },
    "pontarlier": {
     "n": 7,
     "moyenne": {
-     "sp95": 2.081,
-     "diesel": 2.198
+     "sp95": 1.961,
+     "diesel": 1.937
     },
     "min": {
-     "sp95": 1.99,
-     "diesel": 2.158
+     "sp95": 1.899,
+     "diesel": 1.868
     },
     "moyenne_chf": {
-     "sp95": 1.919,
-     "diesel": 2.027
+     "sp95": 1.822,
+     "diesel": 1.8
     },
     "min_chf": {
-     "sp95": 1.835,
-     "diesel": 1.99
+     "sp95": 1.765,
+     "diesel": 1.736
     }
    },
    "morteau": {
     "n": 6,
     "moyenne": {
-     "sp95": 2.066,
-     "diesel": 2.185
+     "sp95": 1.939,
+     "diesel": 1.915
     },
     "min": {
-     "sp95": 1.99,
-     "diesel": 2.149
+     "sp95": 1.899,
+     "diesel": 1.899
     },
     "moyenne_chf": {
-     "sp95": 1.905,
-     "diesel": 2.015
+     "sp95": 1.802,
+     "diesel": 1.78
     },
     "min_chf": {
-     "sp95": 1.835,
-     "diesel": 1.982
+     "sp95": 1.765,
+     "diesel": 1.765
     }
    },
    "delle": {
     "n": 5,
     "moyenne": {
-     "sp95": 2.068,
-     "diesel": 2.173
+     "sp95": 1.917,
+     "diesel": 1.932
     },
     "min": {
-     "sp95": 1.915,
-     "diesel": 2.057
+     "sp95": 1.807,
+     "diesel": 1.851
     },
     "moyenne_chf": {
-     "sp95": 1.907,
-     "diesel": 2.004
+     "sp95": 1.781,
+     "diesel": 1.795
     },
     "min_chf": {
-     "sp95": 1.766,
-     "diesel": 1.897
+     "sp95": 1.679,
+     "diesel": 1.72
     }
    },
    "stlouis": {
     "n": 8,
     "moyenne": {
-     "sp95": 2.073,
-     "diesel": 2.21
+     "sp95": 1.985,
+     "diesel": 1.981
     },
     "min": {
-     "sp95": 1.99,
-     "diesel": 2.149
+     "sp95": 1.888,
+     "diesel": 1.898
     },
     "moyenne_chf": {
-     "sp95": 1.912,
-     "diesel": 2.038
+     "sp95": 1.845,
+     "diesel": 1.841
     },
     "min_chf": {
-     "sp95": 1.835,
-     "diesel": 1.982
+     "sp95": 1.755,
+     "diesel": 1.764
     }
    }
   },
@@ -2673,6 +2673,11 @@
      "2026-10",
      2.21,
      2.051
+    ],
+    [
+     "2026-11",
+     2.05,
+     1.885
     ]
    ],
    "diesel": [
@@ -4340,6 +4345,11 @@
      "2026-10",
      2.36,
      2.191
+    ],
+    [
+     "2026-11",
+     2.15,
+     1.977
     ]
    ]
   }
@@ -134526,7 +134536,7 @@
     8.05
    ],
    [
-    46.612,
+    46.613,
     6.624
    ],
    [
@@ -134955,7 +134965,7 @@
    ],
    [
     46.201,
-    9.022
+    9.023
    ],
    [
     47.106,
@@ -135027,7 +135037,7 @@
    ],
    [
     47.579,
-    9.168
+    9.169
    ],
    [
     47.57,
@@ -136770,7 +136780,7 @@
     6.95
    ],
    [
-    46.845,
+    46.844,
     9.539
    ],
    [
@@ -136915,7 +136925,7 @@
    ],
    [
     46.272,
-    6.123
+    6.122
    ],
    [
     46.273,
@@ -137147,7 +137157,7 @@
    ],
    [
     46.924,
-    7.029
+    7.03
    ],
    [
     47.362,
@@ -137471,7 +137481,7 @@
    ],
    [
     46.708,
-    9.168
+    9.169
    ],
    [
     47.36,
@@ -137819,7 +137829,7 @@
    ],
    [
     47.185,
-    7.931
+    7.932
    ],
    [
     47.347,
@@ -138403,7 +138413,7 @@
    ],
    [
     46.114,
-    7.495
+    7.494
    ],
    [
     46.294,
@@ -138439,7 +138449,7 @@
    ],
    [
     46.802,
-    9.231
+    9.23
    ],
    [
     47.001,
@@ -139123,7 +139133,7 @@
    ],
    [
     47.475,
-    7.66
+    7.661
    ],
    [
     46.941,
@@ -139519,7 +139529,7 @@
    ],
    [
     46.806,
-    6.638
+    6.639
    ],
    [
     47.283,
@@ -139951,7 +139961,7 @@
    ],
    [
     46.878,
-    9.527
+    9.525
    ],
    [
     46.858,
@@ -140031,7 +140041,7 @@
    ],
    [
     47.457,
-    8.213
+    8.214
    ],
    [
     47.245,
@@ -140099,7 +140109,7 @@
    ],
    [
     47.158,
-    7.636
+    7.637
    ],
    [
     46.828,
@@ -140983,7 +140993,7 @@
    ],
    [
     46.578,
-    7.734
+    7.733
    ],
    [
     46.815,
@@ -141727,7 +141737,7 @@
    ],
    [
     46.606,
-    6.916
+    6.917
    ],
    [
     47.253,
@@ -142230,7 +142240,7 @@
     7.041
    ],
    [
-    45.862,
+    45.863,
     8.946
    ],
    [
@@ -142415,7 +142425,7 @@
    ],
    [
     46.443,
-    6.272
+    6.271
    ],
    [
     46.834,
@@ -142667,7 +142677,7 @@
    ],
    [
     46.825,
-    9.525
+    9.527
    ],
    [
     47.225,
@@ -142747,7 +142757,7 @@
    ],
    [
     46.757,
-    6.9
+    6.899
    ],
    [
     45.935,
@@ -142839,7 +142849,7 @@
    ],
    [
     46.68,
-    7.866
+    7.867
    ],
    [
     47.03,
@@ -143323,7 +143333,7 @@
    ],
    [
     45.994,
-    8.808
+    8.809
    ],
    [
     47.351,
@@ -143447,7 +143457,7 @@
    ],
    [
     46.653,
-    6.836
+    6.837
    ],
    [
     46.625,
@@ -143611,7 +143621,7 @@
    ],
    [
     45.997,
-    8.918
+    8.919
    ],
    [
     47.047,
@@ -144079,7 +144089,7 @@
    ],
    [
     47.442,
-    9.206
+    9.207
    ],
    [
     47.25,
@@ -144151,7 +144161,7 @@
    ],
    [
     46.382,
-    6.904
+    6.903
    ],
    [
     46.282,
@@ -144742,8 +144752,8 @@
     8.988
    ],
    [
-    46.41,
-    10.043
+    46.409,
+    10.044
    ],
    [
     47.612,
@@ -145635,7 +145645,7 @@
    ],
    [
     47.264,
-    9.046
+    9.045
    ],
    [
     47.488,
@@ -146386,7 +146396,7 @@
     9.195
    ],
    [
-    46.345,
+    46.346,
     10.064
    ],
    [
@@ -146891,7 +146901,7 @@
    ],
    [
     46.994,
-    9.072
+    9.071
    ],
    [
     46.758,
@@ -146919,7 +146929,7 @@
    ],
    [
     47.015,
-    8.177
+    8.178
    ],
    [
     46.807,
@@ -147235,7 +147245,7 @@
    ],
    [
     46.764,
-    9.221
+    9.22
    ],
    [
     46.391,
@@ -147719,7 +147729,7 @@
    ],
    [
     47.029,
-    8.334
+    8.335
    ],
    [
     46.878,
@@ -147815,7 +147825,7 @@
    ],
    [
     46.344,
-    9.583
+    9.584
    ],
    [
     46.96,
@@ -149271,7 +149281,7 @@
    ],
    [
     46.567,
-    6.564
+    6.563
    ],
    [
     46.626,
@@ -149302,8 +149312,8 @@
     6.43
    ],
    [
-    47.387,
-    7.08
+    47.377,
+    7.065
    ],
    [
     46.793,
@@ -149439,11 +149449,11 @@
    ],
    [
     46.337,
-    6.888
+    6.889
    ],
    [
     46.653,
-    9.096
+    9.095
    ],
    [
     46.618,
@@ -149742,8 +149752,8 @@
     8.032
    ],
    [
-    47.024,
-    7.02
+    47.023,
+    7.017
    ],
    [
     47.129,
@@ -150270,7 +150280,7 @@
     7.929
    ],
    [
-    47.446,
+    47.445,
     8.821
    ],
    [
@@ -150558,61 +150568,61 @@
  ],
  "journal": [
   "== Change BCE",
-  "   334 mois, dernier jour {'date': '2026-11-20', 'eur_chf': 0.9223}",
+  "   335 mois, dernier jour {'date': '2026-12-18', 'eur_chf': 0.9293}",
   "== Niveaux de prix officiels (Eurostat)",
   "   année 2024 : alimentation CH 158.5 / FR 110.1",
   "== Panier officiel (OFAG / INSEE)",
-  "   bananes      OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   pommes       OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   poires       OFAG  241 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   clementines  OFAG  181 mois (2006-02→2026-10) | INSEE  183 mois (1998-01→2026-10)",
-  "   oranges      OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   tomates      OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   carottes     OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   courgettes   OFAG  249 mois (2006-02→2026-10) | INSEE  323 mois (1998-01→2026-10)",
-  "   champignons  OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   oignons      OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   poireaux     OFAG  249 mois (2006-02→2026-10) | INSEE  258 mois (1998-01→2026-10)",
-  "   endives      OFAG  249 mois (2006-02→2026-10) | INSEE  285 mois (1998-01→2026-10)",
-  "   poivrons     OFAG  249 mois (2006-02→2026-10) | INSEE   89 mois (2019-01→2026-10)",
-  "   pdt          OFAG  249 mois (2006-02→2026-10) | INSEE  341 mois (1998-01→2026-10)",
-  "   pain         OFAG   70 mois (2020-01→2026-10) | INSEE  413 mois (1992-01→2026-10)",
-  "   lait         OFAG  321 mois (2000-01→2026-09) | INSEE   82 mois (2020-01→2026-10)",
-  "   beurre       OFAG  321 mois (2000-01→2026-09) | INSEE   82 mois (2020-01→2026-10)",
-  "   emmental     OFAG  265 mois (2004-09→2026-09) | INSEE   82 mois (2020-01→2026-10)",
-  "   yaourt       OFAG  265 mois (2004-09→2026-09) | INSEE   82 mois (2020-01→2026-10)",
-  "   huile        OFAG   76 mois (2020-01→2026-10) | INSEE   82 mois (2020-01→2026-10)",
-  "   fruits et légumes : 244 mois de série, dernier : {'m': '2026-10', 'fx': 0.92819, 'n': 14, 'ch': 33.48, 'fr': 34.26, 'ecart': -2.3, 'cats': {'Fruits': -12.5, 'Légumes': 5.4}}",
-  "   crèmerie : 81 mois, dernier : {'m': '2026-09', 'fx': 0.94299, 'n': 5, 'ch': 20.78, 'fr': 12.27, 'ecart': 69.3, 'cats': {'Crèmerie': 69.3}}",
+  "   bananes      OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   pommes       OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   poires       OFAG  242 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   clementines  OFAG  182 mois (2006-02→2026-11) | INSEE  184 mois (1998-01→2026-11)",
+  "   oranges      OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   tomates      OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   carottes     OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   courgettes   OFAG  250 mois (2006-02→2026-11) | INSEE  324 mois (1998-01→2026-11)",
+  "   champignons  OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   oignons      OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   poireaux     OFAG  250 mois (2006-02→2026-11) | INSEE  259 mois (1998-01→2026-11)",
+  "   endives      OFAG  250 mois (2006-02→2026-11) | INSEE  286 mois (1998-01→2026-11)",
+  "   poivrons     OFAG  250 mois (2006-02→2026-11) | INSEE   90 mois (2019-01→2026-11)",
+  "   pdt          OFAG  250 mois (2006-02→2026-11) | INSEE  342 mois (1998-01→2026-11)",
+  "   pain         OFAG   71 mois (2020-01→2026-11) | INSEE  414 mois (1992-01→2026-11)",
+  "   lait         OFAG  323 mois (2000-01→2026-11) | INSEE   83 mois (2020-01→2026-11)",
+  "   beurre       OFAG  323 mois (2000-01→2026-11) | INSEE   83 mois (2020-01→2026-11)",
+  "   emmental     OFAG  267 mois (2004-09→2026-11) | INSEE   83 mois (2020-01→2026-11)",
+  "   yaourt       OFAG  267 mois (2004-09→2026-11) | INSEE   83 mois (2020-01→2026-11)",
+  "   huile        OFAG   77 mois (2020-01→2026-11) | INSEE   83 mois (2020-01→2026-11)",
+  "   fruits et légumes : 245 mois de série, dernier : {'m': '2026-11', 'fx': 0.91948, 'n': 14, 'ch': 33.04, 'fr': 33.37, 'ecart': -1.0, 'cats': {'Fruits': -13.9, 'Légumes': 8.4}}",
+  "   crèmerie : 83 mois, dernier : {'m': '2026-11', 'fx': 0.91948, 'n': 5, 'ch': 21.21, 'fr': 11.93, 'ecart': 77.7, 'cats': {'Crèmerie': 77.7}}",
   "== Viande (Migros / INSEE)",
-  "   viande entrecote  CH 79.5 (10 produits) | FR 32.52 € (2026-10)",
-  "   viande veau       CH 58.75 (2 produits) | FR 29.61 € (2026-10)",
-  "   viande porc       CH 20.89 (16 produits) | FR 14.03 € (2026-10)",
-  "   viande jambon     CH 38.39 (6 produits) | FR 19.7 € (2026-10)",
+  "   viande entrecote  CH 79.5 (10 produits) | FR 32.33 € (2026-11)",
+  "   viande veau       CH 29.5 (1 produits) | FR 29.88 € (2026-11)",
+  "   viande porc       CH 19.29 (17 produits) | FR 13.84 € (2026-11)",
+  "   viande jambon     CH 38.39 (6 produits) | FR 19.77 € (2026-11)",
   "== Marques (Migros / Open Prices)",
-  "   marque nutella  CH 7.3333/kg (Nutella Nutella · Pâte à tartiner (0.75 kg) à 5.50) | FR 7.147 €/kg (n=9)",
+  "   marque nutella  CH 6.6/kg (Nutella Nutella · Pâte à tartiner (1 kg) à 6.60) | FR 7.147 €/kg (n=8)",
   "   marque coca     CH 1.6/L (Coca-Cola Coca-Cola · Classic  (1.5 L) à 2.40) | FR 1.72 €/L (n=16)",
   "   marque redbull  CH 6.0/L (Red Bull Red Bull · Energy Drink (0.25 L) à 1.50) | FR 4.52 €/L (n=21)",
   "   marque pringles CH 17.8378/kg (Pringles Pringles · Original (0.185 kg) à 3.30) | FR 11.514 €/kg (n=18)",
-  "   marque kinder   CH 34.8837/kg (Kinder Kinder · Bueno (0.043 kg) à 1.50) | FR 20.543 €/kg (n=23)",
-  "   marque lindt    CH 48.0/kg (Excellence Lindt Excellence · Noir · 70% cacao (0.1 kg) à 4.80) | FR 30.9 €/kg (n=7)",
-  "   marque oreo     CH 19.1558/kg (Oreo Oreo · Original (0.154 kg) à 2.95) | FR 9.74 €/kg (n=15)",
+  "   marque kinder   CH 19.7674/kg (Kinder Kinder · Bueno (0.43 kg) à 8.50) | FR 20.543 €/kg (n=20)",
+  "   marque lindt    CH 48.0/kg (Excellence Lindt Excellence · Noir · 70% cacao (0.1 kg) à 4.80) | FR 30.9 €/kg (n=8)",
+  "   marque oreo     CH 19.1558/kg (Oreo Oreo · Original (0.154 kg) à 2.95) | FR 9.74 €/kg (n=14)",
   "   marque babybel  CH 21.5909/kg (Mini Babybel Mini Babybel · Fromage à pâte mi-dure (0.264 kg) à 5.70) | FR 18.239 €/kg (n=2)",
-  "   marque evian    CH 0.7222/L (Evian Evian · Eau minérale (9 L) à 6.50) | FR 0.412 €/L (n=9)",
+  "   marque evian    CH 0.7667/L (Evian Evian · Eau minérale (9 L) à 6.90) | FR 0.412 €/L (n=9)",
   "   marque pesto    CH 20.5263/kg (Barilla Barilla · Pesto · Genovese (0.19 kg) à 3.90) | FR 13.105 €/kg (n=14)",
   "== Carburant",
-  "   carburant annemasse   11 stations, moyenne {'sp95': 1.95, 'diesel': 2.135}",
-  "   carburant stjulien    1 stations, moyenne {'sp95': 1.987, 'diesel': 2.117}",
-  "   carburant genisferney 7 stations, moyenne {'sp95': 1.964, 'diesel': 2.131}",
-  "   carburant divonnegex  5 stations, moyenne {'sp95': 1.961, 'diesel': 2.131}",
-  "   carburant thonon      11 stations, moyenne {'sp95': 1.964, 'diesel': 2.166}",
-  "   carburant evian       7 stations, moyenne {'sp95': 1.936, 'diesel': 2.121}",
-  "   carburant lesrousses  6 stations, moyenne {'sp95': 2.111, 'diesel': 2.189}",
-  "   carburant jougne      1 stations, moyenne {'sp95': 1.968, 'diesel': 2.092}",
-  "   carburant pontarlier  7 stations, moyenne {'sp95': 2.081, 'diesel': 2.198}",
-  "   carburant morteau     6 stations, moyenne {'sp95': 2.066, 'diesel': 2.185}",
-  "   carburant delle       5 stations, moyenne {'sp95': 2.068, 'diesel': 2.173}",
-  "   carburant stlouis     8 stations, moyenne {'sp95': 2.073, 'diesel': 2.21}",
+  "   carburant annemasse   11 stations, moyenne {'sp95': 1.924, 'diesel': 1.881}",
+  "   carburant stjulien    1 stations, moyenne {'sp95': 1.914, 'diesel': 1.939}",
+  "   carburant genisferney 7 stations, moyenne {'sp95': 1.939, 'diesel': 1.945}",
+  "   carburant divonnegex  5 stations, moyenne {'sp95': 1.946, 'diesel': 1.921}",
+  "   carburant thonon      11 stations, moyenne {'sp95': 1.925, 'diesel': 1.98}",
+  "   carburant evian       7 stations, moyenne {'sp95': 1.901, 'diesel': 1.936}",
+  "   carburant lesrousses  6 stations, moyenne {'sp95': 1.961, 'diesel': 1.949}",
+  "   carburant jougne      1 stations, moyenne {'sp95': 1.884, 'diesel': 1.865}",
+  "   carburant pontarlier  7 stations, moyenne {'sp95': 1.961, 'diesel': 1.937}",
+  "   carburant morteau     6 stations, moyenne {'sp95': 1.939, 'diesel': 1.915}",
+  "   carburant delle       5 stations, moyenne {'sp95': 1.917, 'diesel': 1.932}",
+  "   carburant stlouis     8 stations, moyenne {'sp95': 1.985, 'diesel': 1.981}",
   "   carburant CH (OFDF) diesel {'ch_chf': 2.29, 'fr_eur': 2.19} sp95 {'ch_chf': 1.89, 'fr_eur': 2.04} (20 novembre 2026re 2026)",
   "== Magasins (Que Choisir)",
   "   panel national : 168 magasins, médiane 367.5 €",
@@ -150637,18 +150647,20 @@
   "   stlouis     4 magasins, indice médian 0.9574",
   "== Trajets",
   "   4142 localités suisses (swisstopo)",
-  "   trajets : 1 localités à calculer sur 4142",
+  "   trajets : 0 localités à calculer sur 4142",
   "   trajets disponibles pour 4142 localités",
   "== Contrôles",
-  "   reprise : Viande veau : prix suisse du 2026-10-25 repris (2 produits seulement).",
-  "   ALERTE : Marque kinder : écart passé de 14.5 % à 84.1 % en un mois."
+  "   reprise : Viande veau : prix suisse du 2026-10-25 repris (1 produits seulement).",
+  "   ALERTE : Marque kinder : écart passé de 84.1 % à 3.5 % en un mois.",
+  "   ALERTE : OFDF : prix français diesel du tableau (2.19 €) éloigné du flux officiel (1.932 €)."
  ],
  "controles": {
   "alertes": [
-   "Marque kinder : écart passé de 14.5 % à 84.1 % en un mois."
+   "Marque kinder : écart passé de 84.1 % à 3.5 % en un mois.",
+   "OFDF : prix français diesel du tableau (2.19 €) éloigné du flux officiel (1.932 €)."
   ],
   "reprises": [
-   "Viande veau : prix suisse du 2026-10-25 repris (2 produits seulement)."
+   "Viande veau : prix suisse du 2026-10-25 repris (1 produits seulement)."
   ]
  }
 }

@@ -1,0 +1,90 @@
+{
+ "mois": "2026-12",
+ "date": "2026-12-20",
+ "gaps": {
+  "m": 61.7,
+  "c": 56.2,
+  "f": 9.0,
+  "p": 48.5,
+  "b": 58.4
+ },
+ "total": {
+  "ecart": 43.6,
+  "economie": 30.4
+ },
+ "officiel": {
+  "gaps": {
+   "m": 61.7,
+   "c": 56.2,
+   "f": 9.0,
+   "p": 48.5,
+   "b": 58.4
+  },
+  "detail": {
+   "m": {
+    "officiel": 57.7,
+    "change": 2.51,
+    "evolution": 0.0
+   },
+   "c": {
+    "officiel": 53.3,
+    "change": 2.51,
+    "evolution": -0.6
+   },
+   "f": {
+    "officiel": 14.9,
+    "change": 2.51,
+    "evolution": -7.5
+   },
+   "p": {
+    "officiel": 44.9,
+    "change": 2.51,
+    "evolution": 0.0
+   },
+   "b": {
+    "officiel": 54.5,
+    "change": 2.51,
+    "evolution": 0.0
+   }
+  },
+  "annee": "2024",
+  "fx_annee": 0.9526
+ },
+ "releves": {
+  "m": 119.5,
+  "c": 77.7,
+  "f": -1.7,
+  "p": null,
+  "b": 36.9
+ },
+ "mois_releves": "2026-11",
+ "essence": {
+  "sp95_ch": 1.89,
+  "diesel_ch": 2.29,
+  "sp95_fr": 1.796,
+  "diesel_fr": 1.795,
+  "sp95_ecart": 5.2,
+  "diesel_ecart": 27.6
+ },
+ "fx": 0.9293,
+ "fl_12m_il_y_a_un_an": 0.7,
+ "groupes": {
+  "tout": {
+   "ecart": 43.6,
+   "economie": 30.4
+  },
+  "suisse": {
+   "ecart": 35.5,
+   "economie": 26.2
+  },
+  "import": {
+   "ecart": 58.4,
+   "economie": 36.9
+  },
+  "mixte": {
+   "ecart": 48.5,
+   "economie": 32.7
+  }
+ },
+ "version": 4
+}

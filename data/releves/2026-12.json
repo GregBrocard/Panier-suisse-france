@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-20",
+ "fx": {
+  "date": "2026-12-18",
+  "eur_chf": 0.9293
+ },
+ "viande": [
+  {
+   "id": "entrecote",
+   "label": "Entrecôte de bœuf",
+   "unit": "kg",
+   "qty": 0.3,
+   "ch": 79.5,
+   "ch_migros": 79.5,
+   "ajustement_discount": 0.0,
+   "ch_n": 10,
+   "ch_produits": [
+    "M-Classic M-Classic · Entrecôte de bœuf  — 44.50/kg",
+    "Migros Migros · Entrecôte de bœuf  — 45.00/kg",
+    "Migros Migros · Entrecôte de bœuf — 50.00/kg",
+    "Migros Migros · Entrecôte de bœuf — 50.00/kg",
+    "Entrecôte de bœuf — 79.50/kg",
+    "Entrecôte de bœuf · De la région — 79.50/kg",
+    "Sélection Sélection · Entrecôte — 79.50/kg",
+    "Weiderind Weiderind · Entrecôte de bœuf · De la région — 84.00/kg"
+   ],
+   "fr_eur": 32.33,
+   "fr_mois": "2026-11",
+   "fr_chf": 29.73,
+   "insee": "000442435",
+   "ecart": 167.4
+  },
+  {
+   "id": "veau",
+   "label": "Escalope de veau",
+   "unit": "kg",
+   "qty": 0.2,
+   "ch": 57.75,
+   "ch_migros": 57.75,
+   "ajustement_discount": 0.0,
+   "ch_n": 2,
+   "ch_produits": [
+    "Migros Migros · Escalope à la chair à saucisse de veau · De la région — 29.50/kg",
+    "Escalopes de veau Qualivo · De la région — 86.00/kg"
+   ],
+   "fr_eur": 29.88,
+   "fr_mois": "2026-11",
+   "fr_chf": 27.47,
+   "insee": "000442441",
+   "ecart": 110.2,
+   "reprise": "2026-10-25"
+  },
+  {
+   "id": "porc",
+   "label": "Rôti de porc",
+   "unit": "kg",
+   "qty": 0.4,
+   "ch": 19.29,
+   "ch_migros": 19.29,
+   "ajustement_discount": 0.0,
+   "ch_n": 17,
+   "ch_produits": [
+    "M-Budget M-Budget · saucisse à rôtir de porc — 10.13/kg",
+    "Saucisse à rôtir de porc · De la région — 12.86/kg",
+    "Saucisse à rôtir de porc · De la région — 14.21/kg",
+    "Rôti de porc · De la région — 16.50/kg",
+    "Saucisse à rôtir de porc · De la région — 18.75/kg",
+    "Migros Migros · Saucisse à rôtir de porc — 18.79/kg",
+    "Saucisse à rôtir de porc · De la région — 18.83/kg",
+    "Migros Migros · Saucisse à rôtir de porc — 19.09/kg"
+   ],
+   "fr_eur": 13.84,
+   "fr_mois": "2026-11",
+   "fr_chf": 12.73,
+   "insee": "000442448",
+   "ecart": 51.5
+  },
+  {
+   "id": "jambon",
+   "label": "Jambon cuit supérieur",
+   "unit": "kg",
+   "qty": 0.2,
+   "ch": 38.39,
+   "ch_migros": 38.39,
+   "ajustement_discount": 0.0,
+   "ch_n": 6,
+   "ch_produits": [
+    "Da Emilio Da Emilio · Pinsa · au jambon cuit — 18.06/kg",
+    "Jambonneau · De la région, cuit — 24.50/kg",
+    "Tradition Tradition · Jambon cuit — 37.50/kg",
+    "Rapelli Rapelli · Jambon cuit de cuisse Puccini — 39.29/kg",
+    "Spécialité Suisse Spécialité Suisse · Jambon cuit · De la région — 45.00/kg",
+    "Jambon cuit de bœuf · De la région — 55.00/kg"
+   ],
+   "fr_eur": 19.77,
+   "fr_mois": "2026-11",
+   "fr_chf": 18.18,
+   "insee": "000849397",
+   "ecart": 111.2
+  }
+ ],
+ "marques": [
+  {
+   "id": "nutella",
+   "label": "Nutella",
+   "unit": "kg",
+   "qty": 0.75,
+   "ch_unit": 6.6,
+   "ch_produit": "Nutella Nutella · Pâte à tartiner (1 kg) à 6.60",
+   "ch_url": "https://www.migros.ch/fr/product/151210200000",
+   "fr_unit_eur": 7.147,
+   "fr_n": 8,
+   "fr_produit": "Pâte à tartiner Nutella noisettes et cacao - 750g 750g",
+   "fr_prix_eur": 5.36,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 8,
+   "ean_fr": [
+    "3017620421006"
+   ],
+   "fr_unit_chf": 6.642,
+   "ecart": -0.6
+  },
+  {
+   "id": "coca",
+   "label": "Coca-Cola (bouteille PET)",
+   "unit": "L",
+   "qty": 1.5,
+   "ch_unit": 1.6,
+   "ch_produit": "Coca-Cola Coca-Cola · Classic  (1.5 L) à 2.40",
+   "ch_url": "https://www.migros.ch/fr/product/120974000000",
+   "fr_unit_eur": 1.72,
+   "fr_n": 16,
+   "fr_produit": "Coca-Cola goût original 1250ml",
+   "fr_prix_eur": 2.15,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 16,
+   "ean_fr": [
+    "5449000267412"
+   ],
+   "fr_unit_chf": 1.598,
+   "ecart": 0.1
+  },
+  {
+   "id": "redbull",
+   "label": "Red Bull 25 cl",
+   "unit": "L",
+   "qty": 0.25,
+   "ch_unit": 6.0,
+   "ch_produit": "Red Bull Red Bull · Energy Drink (0.25 L) à 1.50",
+   "ch_url": "https://www.migros.ch/fr/product/120265000000",
+   "fr_unit_eur": 4.52,
+   "fr_n": 21,
+   "fr_produit": "25 cl Red Bull - Energy Drink 250ml",
+   "fr_prix_eur": 1.13,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 21,
+   "ean_fr": [
+    "9002490205973"
+   ],
+   "fr_unit_chf": 4.2,
+   "ecart": 42.9
+  },
+  {
+   "id": "pringles",
+   "label": "Pringles Original",
+   "unit": "kg",
+   "qty": 0.175,
+   "ch_unit": 17.8378,
+   "ch_produit": "Pringles Pringles · Original (0.185 kg) à 3.30",
+   "ch_url": "https://www.migros.ch/fr/product/101980000000",
+   "fr_unit_eur": 11.514,
+   "fr_n": 18,
+   "fr_produit": "Pringles Original 175g",
+   "fr_prix_eur": 2.015,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 18,
+   "ean_fr": [
+    "5053990156009"
+   ],
+   "fr_unit_chf": 10.7,
+   "ecart": 66.7
+  },
+  {
+   "id": "kinder",
+   "label": "Kinder Bueno",
+   "unit": "kg",
+   "qty": 0.129,
+   "ch_unit": 19.7674,
+   "ch_produit": "Kinder Kinder · Bueno (0.43 kg) à 8.50",
+   "ch_url": "https://www.migros.ch/fr/product/101582600000",
+   "fr_unit_eur": 20.543,
+   "fr_n": 20,
+   "fr_produit": "Barre Chocolatée Kinder Bueno Chocolat au Lait 129g",
+   "fr_prix_eur": 2.65,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 20,
+   "ean_fr": [
+    "8000500025857"
+   ],
+   "fr_unit_chf": 19.091,
+   "ecart": 3.5
+  },
+  {
+   "id": "lindt",
+   "label": "Lindt Excellence noir 100 g",
+   "unit": "kg",
+   "qty": 0.1,
+   "ch_unit": 48.0,
+   "ch_produit": "Excellence Lindt Excellence · Noir · 70% cacao (0.1 kg) à 4.80",
+   "ch_url": "https://www.migros.ch/fr/product/100189700000",
+   "fr_unit_eur": 30.9,
+   "fr_n": 8,
+   "fr_produit": "LINDT EXCELLENCE Smooth Dark 78% 100g",
+   "fr_prix_eur": 3.09,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 8,
+   "ean_fr": [
+    "3046920010047"
+   ],
+   "fr_unit_chf": 28.715,
+   "ecart": 67.2
+  },
+  {
+   "id": "oreo",
+   "label": "Oreo Original",
+   "unit": "kg",
+   "qty": 0.154,
+   "ch_unit": 19.1558,
+   "ch_produit": "Oreo Oreo · Original (0.154 kg) à 2.95",
+   "ch_url": "https://www.migros.ch/fr/product/110561100000",
+   "fr_unit_eur": 9.74,
+   "fr_n": 14,
+   "fr_produit": "OREO ORIGINAL 154g",
+   "fr_prix_eur": 1.5,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 14,
+   "ean_fr": [
+    "7622300336738"
+   ],
+   "fr_unit_chf": 9.051,
+   "ecart": 111.6
+  },
+  {
+   "id": "babybel",
+   "label": "Mini Babybel (12 × 22 g)",
+   "unit": "kg",
+   "qty": 0.264,
+   "ch_unit": 21.5909,
+   "ch_produit": "Mini Babybel Mini Babybel · Fromage à pâte mi-dure (0.264 kg) à 5.70",
+   "ch_url": "https://www.migros.ch/fr/product/212430300000",
+   "fr_unit_eur": 18.239,
+   "fr_n": 2,
+   "fr_produit": "Babybel 264g",
+   "fr_prix_eur": 4.815,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 2,
+   "ean_fr": [
+    "3073781178005"
+   ],
+   "fr_unit_chf": 16.95,
+   "ecart": 27.4
+  },
+  {
+   "id": "evian",
+   "label": "Evian (6 × 1,5 L)",
+   "unit": "L",
+   "qty": 3.0,
+   "ch_unit": 0.7667,
+   "ch_produit": "Evian Evian · Eau minérale (9 L) à 6.90",
+   "ch_url": "https://www.migros.ch/fr/product/120804900000",
+   "fr_unit_eur": 0.412,
+   "fr_n": 9,
+   "fr_produit": "Evian 9000ml",
+   "fr_prix_eur": 3.71,
+   "fr_depuis": "2025-12-20",
+   "fenetre_mois": 12,
+   "fr_n_12m": 9,
+   "ean_fr": [
+    "3068320120263"
+   ],
+   "fr_unit_chf": 0.383,
+   "ecart": 100.2
+  },
+  {
+   "id": "pesto",
+   "label": "Barilla Pesto alla Genovese",
+   "unit": "kg",
+   "qty": 0.19,
+   "ch_unit": 20.5263,
+   "ch_produit": "Barilla Barilla · Pesto · Genovese (0.19 kg) à 3.90",
+   "ch_url": "https://www.migros.ch/fr/product/153202000000",
+   "fr_unit_eur": 13.105,
+   "fr_n": 14,
+   "fr_produit": "Barilla PESTO alla GENOVESE 190g",
+   "fr_prix_eur": 2.49,
+   "fr_depuis": "2026-06-20",
+   "fenetre_mois": 6,
+   "fr_n_12m": 19,
+   "ean_fr": [
+    "8076809513753"
+   ],
+   "fr_unit_chf": 12.178,
+   "ecart": 68.6
+  }
+ ],
+ "carburant": {
+  "destinations": {
+   "annemasse": {
+    "n": 11,
+    "moyenne": {
+     "sp95": 1.924,
+     "diesel": 1.881
+    },
+    "min": {
+     "sp95": 1.865,
+     "diesel": 1.799
+    }
+   },
+   "stjulien": {
+    "n": 1,
+    "moyenne": {
+     "sp95": 1.914,
+     "diesel": 1.939
+    },
+    "min": {
+     "sp95": 1.914,
+     "diesel": 1.939
+    }
+   },
+   "genisferney": {
+    "n": 7,
+    "moyenne": {
+     "sp95": 1.939,
+     "diesel": 1.945
+    },
+    "min": {
+     "sp95": 1.859,
+     "diesel": 1.819
+    }
+   },
+   "divonnegex": {
+    "n": 5,
+    "moyenne": {
+     "sp95": 1.946,
+     "diesel": 1.921
+    },
+    "min": {
+     "sp95": 1.855,
+     "diesel": 1.819
+    }
+   },
+   "thonon": {
+    "n": 11,
+    "moyenne": {
+     "sp95": 1.925,
+     "diesel": 1.98
+    },
+    "min": {
+     "sp95": 1.863,
+     "diesel": 1.825
+    }
+   },
+   "evian": {
+    "n": 7,
+    "moyenne": {
+     "sp95": 1.901,
+     "diesel": 1.936
+    },
+    "min": {
+     "sp95": 1.863,
+     "diesel": 1.825
+    }
+   },
+   "lesrousses": {
+    "n": 6,
+    "moyenne": {
+     "sp95": 1.961,
+     "diesel": 1.949
+    },
+    "min": {
+     "sp95": 1.889,
+     "diesel": 1.889
+    }
+   },
+   "jougne": {
+    "n": 1,
+    "moyenne": {
+     "sp95": 1.884,
+     "diesel": 1.865
+    },
+    "min": {
+     "sp95": 1.884,
+     "diesel": 1.865
+    }
+   },
+   "pontarlier": {
+    "n": 7,
+    "moyenne": {
+     "sp95": 1.961,
+     "diesel": 1.937
+    },
+    "min": {
+     "sp95": 1.899,
+     "diesel": 1.868
+    }
+   },
+   "morteau": {
+    "n": 6,
+    "moyenne": {
+     "sp95": 1.939,
+     "diesel": 1.915
+    },
+    "min": {
+     "sp95": 1.899,
+     "diesel": 1.899
+    }
+   },
+   "delle": {
+    "n": 5,
+    "moyenne": {
+     "sp95": 1.917,
+     "diesel": 1.932
+    },
+    "min": {
+     "sp95": 1.807,
+     "diesel": 1.851
+    }
+   },
+   "stlouis": {
+    "n": 8,
+    "moyenne": {
+     "sp95": 1.985,
+     "diesel": 1.981
+    },
+    "min": {
+     "sp95": 1.888,
+     "diesel": 1.898
+    }
+   }
+  },
+  "ch": {
+   "source": "https://www.bazg.admin.ch/dam/fr/sd-web/GEosTpUlCewh/Monatstabelle%20T%204.4f.02.pdf",
+   "date_texte": "20 novembre 2026re 2026",
+   "zones": {
+    "bale": {
+     "sp95": {
+      "ch_chf": 1.87,
+      "etranger_eur": 1.829
+     },
+     "diesel": {
+      "ch_chf": 2.27,
+      "etranger_eur": 2.109
+     }
+    },
+    "kreuzlingen": {
+     "sp95": {
+      "ch_chf": 1.86,
+      "etranger_eur": 1.989
+     },
+     "diesel": {
+      "ch_chf": 2.29,
+      "etranger_eur": 2.169
+     }
+    },
+    "tessin": {
+     "sp95": {
+      "ch_chf": 1.86,
+      "etranger_eur": 1.934
+     },
+     "diesel": {
+      "ch_chf": 2.22,
+      "etranger_eur": 2.189
+     }
+    },
+    "geneve": {
+     "sp95": {
+      "ch_chf": 1.89,
+      "etranger_eur": 2.04
+     },
+     "diesel": {
+      "ch_chf": 2.29,
+      "etranger_eur": 2.19
+     }
+    },
+    "liechtenstein": {
+     "sp95": {
+      "ch_chf": 1.89,
+      "etranger_eur": 1.569
+     },
+     "diesel": {
+      "ch_chf": 2.29,
+      "etranger_eur": 1.979
+     }
+    }
+   },
+   "sp95": {
+    "ch_chf": 1.89,
+    "fr_eur": 2.04
+   },
+   "diesel": {
+    "ch_chf": 2.29,
+    "fr_eur": 2.19
+   }
+  }
+ }
+}

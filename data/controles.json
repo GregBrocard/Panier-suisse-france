@@ -1,9 +1,10 @@
 {
- "date": "2026-11-20",
+ "date": "2026-12-20",
  "alertes": [
-  "Marque kinder : écart passé de 14.5 % à 84.1 % en un mois."
+  "Marque kinder : écart passé de 84.1 % à 3.5 % en un mois.",
+  "OFDF : prix français diesel du tableau (2.19 €) éloigné du flux officiel (1.932 €)."
  ],
  "reprises": [
-  "Viande veau : prix suisse du 2026-10-25 repris (2 produits seulement)."
+  "Viande veau : prix suisse du 2026-10-25 repris (1 produits seulement)."
  ]
 }
