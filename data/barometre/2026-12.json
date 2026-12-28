@@ -61,9 +61,9 @@
  "essence": {
   "sp95_ch": 1.89,
   "diesel_ch": 2.29,
-  "sp95_fr": 1.802,
+  "sp95_fr": 1.798,
   "diesel_fr": 1.809,
-  "sp95_ecart": 4.9,
+  "sp95_ecart": 5.1,
   "diesel_ecart": 26.6
  },
  "fx": 0.9293,
